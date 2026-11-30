@@ -3,6 +3,8 @@ import 'package:fl_clash/models/models.dart';
 import 'package:fl_clash/providers/app.dart';
 import 'package:fl_clash/providers/config.dart';
 import 'package:fl_clash/providers/state.dart';
+import 'package:fl_clash/sangfor/models.dart';
+import 'package:fl_clash/sangfor/providers.dart';
 import 'package:fl_clash/state.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -37,9 +39,16 @@ void main() {
   void enableSystemProxy({required bool running, int mixedPort = 7890}) {
     container.read(networkSettingProvider.notifier).value = const NetworkProps()
         .copyWith(systemProxy: true);
-    container.read(patchClashConfigProvider.notifier).value =
-        const PatchClashConfig().copyWith(mixedPort: mixedPort);
-    container.read(runTimeProvider.notifier).value = running ? 1 : null;
+    container
+        .read(sangforRuntimeProvider.notifier)
+        .setSnapshot(
+          SangforRuntimeSnapshot(
+            state: running
+                ? SangforWorkState.connected
+                : SangforWorkState.disconnected,
+            proxyPort: running ? mixedPort : null,
+          ),
+        );
   }
 
   testWidgets('renders its child unchanged', (tester) async {
@@ -73,7 +82,9 @@ void main() {
     await tester.pump();
     enableSystemProxy(running: true, mixedPort: 7891);
     await tester.pump();
-    container.read(runTimeProvider.notifier).value = null;
+    container
+        .read(sangforRuntimeProvider.notifier)
+        .setSnapshot(const SangforRuntimeSnapshot());
     await tester.pumpAndSettle();
 
     expect(container.read(proxyStateProvider).isStart, isFalse);
@@ -82,13 +93,17 @@ void main() {
     await tester.pumpWidget(const SizedBox.shrink());
   });
 
-  test('a running core reports the mixed port as the proxy target', () {
-    container.read(runTimeProvider.notifier).value = 1;
+  test('a connected Sangfor session reports its local proxy port', () {
+    container
+        .read(sangforRuntimeProvider.notifier)
+        .setSnapshot(
+          const SangforRuntimeSnapshot(
+            state: SangforWorkState.connected,
+            proxyPort: 7892,
+          ),
+        );
     container.read(networkSettingProvider.notifier).value = const NetworkProps()
         .copyWith(systemProxy: true);
-    container.read(patchClashConfigProvider.notifier).value =
-        const PatchClashConfig().copyWith(mixedPort: 7892);
-
     final state = container.read(proxyStateProvider);
     expect(state.isStart, isTrue);
     expect(state.systemProxy, isTrue);
@@ -102,7 +117,11 @@ void main() {
       ],
     );
     addTearDown(suspended.dispose);
-    suspended.read(runTimeProvider.notifier).value = 1;
+    suspended
+        .read(sangforRuntimeProvider.notifier)
+        .setSnapshot(
+          const SangforRuntimeSnapshot(state: SangforWorkState.connected),
+        );
     suspended.read(currentSSIDProvider.notifier).value = 'Office Wi-Fi';
 
     expect(suspended.read(proxyStateProvider).isStart, isFalse);

@@ -29,7 +29,10 @@ bool _hasSelection(Proxy proxy) => proxy.now?.isNotEmpty ?? false;
 @riverpod
 ProxyState proxyState(Ref ref) {
   final suspend = ref.watch(suspendProvider);
-  final isStart = ref.watch(runTimeProvider.select((state) => state != null));
+  final runtime = ref.watch(sangforRuntimeProvider);
+  final coreStarted = ref.watch(
+    runTimeProvider.select((state) => state != null),
+  );
   final systemProxySelector = ref.watch(
     networkSettingProvider.select(
       (state) => SystemProxySelectorState(
@@ -39,17 +42,20 @@ ProxyState proxyState(Ref ref) {
       ),
     ),
   );
-  final mixedPort = ref.watch(
-    patchClashConfigProvider.select((state) => state.mixedPort),
-  );
   final moduleBypass = ref.watch(mitmModuleNetworkProvider).value?.bypassDomain;
   return ProxyState(
-    isStart: suspend ? false : isStart,
+    isStart: suspend ? false : runtime.isConnected || coreStarted,
     systemProxy: systemProxySelector.systemProxy,
     bassDomain:
         moduleBypass?.applyTo(systemProxySelector.bypassDomain) ??
         systemProxySelector.bypassDomain,
-    port: mixedPort,
+    port:
+        runtime.proxyPort ??
+        (coreStarted
+            ? ref.watch(
+                patchClashConfigProvider.select((state) => state.mixedPort),
+              )
+            : 0),
     pacScript: systemProxySelector.pacScript,
   );
 }
@@ -155,7 +161,13 @@ ProxiesTabState proxiesTabState(Ref ref) {
 
 @riverpod
 bool isStart(Ref ref) {
-  return ref.watch(runTimeProvider.select((state) => state != null));
+  final sangforConnected = ref.watch(
+    sangforRuntimeProvider.select((state) => state.isConnected),
+  );
+  final coreStarted = ref.watch(
+    runTimeProvider.select((state) => state != null),
+  );
+  return sangforConnected || coreStarted;
 }
 
 @riverpod

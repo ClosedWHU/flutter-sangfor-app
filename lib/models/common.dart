@@ -492,6 +492,11 @@ String _encodeDavPassword(String password) {
   ].join('.');
 }
 
+String encodeObfuscatedPassword(String password) =>
+    _encodeDavPassword(password);
+
+String decodeObfuscatedPassword(String? value) => _decodeDavPassword(value);
+
 String _decodeDavPassword(String? value) {
   if (value == null || value.isEmpty) {
     return '';

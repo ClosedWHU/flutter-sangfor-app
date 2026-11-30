@@ -4288,4 +4288,73 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Conditions on one field match any of them, on different fields all.';
+
+  @override
+  String get accounts => 'Accounts';
+
+  @override
+  String get addAccount => 'Add account';
+
+  @override
+  String get editAccount => 'Edit account';
+
+  @override
+  String get noAccounts => 'No accounts';
+
+  @override
+  String get accountsEmptyDesc =>
+      'Add an aTrust or EasyConnect account to connect.';
+
+  @override
+  String get accountType => 'Type';
+
+  @override
+  String get loginDomain => 'Login domain';
+
+  @override
+  String get allowUnverifiedCertificates => 'Allow unverified certificates';
+
+  @override
+  String get allowUnverifiedCertificatesDesc =>
+      'Only enable this for a private server you trust.';
+
+  @override
+  String get verificationCode => 'Verification code';
+
+  @override
+  String get connectFailed => 'Connection failed';
+
+  @override
+  String get disconnecting => 'Disconnecting';
+
+  @override
+  String get connectionError => 'Connection error';
+
+  @override
+  String get noAccountSelected => 'No account selected';
+
+  @override
+  String get virtualAddress => 'Virtual IP';
+
+  @override
+  String get localProxy => 'Local proxy';
+
+  @override
+  String get routedResources => 'Routed resources';
+
+  @override
+  String get splitTunneling => 'Server resource routing';
+
+  @override
+  String get splitTunnelingDesc =>
+      'Server-issued resources use the VPN tunnel; other traffic connects directly.';
+
+  @override
+  String get connect => 'Connect';
+
+  @override
+  String get disconnect => 'Disconnect';
+
+  @override
+  String get switchAccount => 'Switch account';
 }

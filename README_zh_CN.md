@@ -1,135 +1,73 @@
 <div align="center">
 
-<img src="assets/images/icon.png" alt="FlClash" width="88">
+<img src="assets/images/icon.png" alt="Sangfor Connect" width="88">
 
-# FlClash
+# Sangfor Connect
 
-基于 ClashMeta 的多平台代理客户端，简单易用，开源无广告。
+基于 FlClash 精美界面打造的多平台 aTrust / EasyConnect 客户端。
 
 [English](README.md) · **简体中文**
-
-[![Release](https://img.shields.io/github/v/release/chen08209/FlClash?style=flat-square&label=release)](https://github.com/chen08209/FlClash/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/chen08209/FlClash/total?style=flat-square&logo=github)](https://github.com/chen08209/FlClash/releases)
-[![License](https://img.shields.io/github/license/chen08209/FlClash?style=flat-square)](LICENSE)
-[![Telegram](https://img.shields.io/badge/Telegram-channel-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/FlClash)
-
-[官网](https://chen08209.github.io/FlClash/zh) · [下载](#下载) · [更新日志](CHANGELOG.md) · [从源码构建](#从源码构建)
 
 </div>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="snapshots/preview-dark.png">
-    <img alt="FlClash 在 MacBook 与手机上的仪表盘" src="snapshots/preview.png" width="92%">
+    <img alt="Sangfor Connect 仪表盘" src="snapshots/preview.png" width="92%">
   </picture>
 </p>
 
 ## 功能
 
-- **一个应用覆盖 Android、Windows、macOS 和 Linux**，桌面端同时提供 x64 与 ARM64 版本。
-- **mihomo（Clash.Meta）内核**：规则分流、代理组、延迟测试、系统代理与 TUN 模式。
-- **配置管理**：通过订阅链接或文件导入配置，内置编辑器，支持覆写脚本以及自定义规则、代理和代理组。
-- **实时查看**连接、请求、DNS 查询和日志。
-- **Material You 设计，融合 Apple 式交互**：支持动态取色、浅色与深色主题，连续曲率圆角，弹出面板可在几档高度间吸附，布局随屏幕从手机到桌面自适应。
-- **备份与恢复**：通过 WebDAV 或本地文件。
-- **平台细节**：Android 上有快捷设置磁贴、分应用代理和 Android TV 支持；桌面端有托盘菜单和全局快捷键。
-- **开源无广告**，以 GPL-3.0 协议发布。
+- **aTrust / EasyConnect 账号**：添加、编辑、选择并切换多个网关账号。
+- **纯 Dart 深信服协议接入**：通过 [flutter_sangfor](https://github.com/TsinbeiLabs/flutter_sangfor) 实现，不依赖厂商 SDK 二进制。
+- **服务器资源分流**：服务器下发名单内的资源走 VPN 隧道，其他流量直接连接，符合 Sangfor 网关只对授权资源提供代理的模型。
+- **统一本地代理入口**：应用在本机回环地址同时兼容 HTTP 与 SOCKS5 客户端，并在转发前根据服务器资源名单选择隧道或直连。
+- **保留 FlClash 界面体系**：Material You 动态取色、明暗主题、连续圆角、桌面与移动端自适应布局、底部表单、托盘与备份恢复。
+- **密码与验证码登录**：支持 Dart 连接器暴露的短信、TOTP、RADIUS 等二次认证输入流程。
 
-## 下载
-
-从 [GitHub Releases](https://github.com/chen08209/FlClash/releases/latest) 获取最新版本，或打开
-[官网](https://chen08209.github.io/FlClash/zh#download)，它会自动为你的设备选好安装包。
-
-| 平台 | 安装包 | 说明 |
-| --- | --- | --- |
-| Android | `arm64`（arm64-v8a）、`armv7`（armeabi-v7a）、`amd64`（x86_64）三种 APK | 绝大多数手机选 `arm64`。也可以通过下方的 F-Droid 仓库安装。 |
-| Windows 10 及以上 | 安装版（`.exe`）或便携版（`.zip`），分 x64 与 ARM64 | 骁龙等 ARM 架构笔记本选 ARM64。 |
-| macOS 12 及以上 | Apple Silicon 与 Intel 两种 DMG | 也可以通过 Homebrew 安装。 |
-| Linux | `.deb`、`.rpm` 和 AppImage，分 x64 与 ARM64 | 托盘依赖见下方说明。 |
-
-<p>
-  <a href="https://chen08209.github.io/FlClash-fdroid-repo/repo?fingerprint=789D6D32668712EF7672F9E58DEEB15FBD6DCEEC5AE7A4371EA72F2AAE8A12FD"><img alt="Get it on F-Droid" src="snapshots/get-it-on-fdroid.svg" height="56"></a>
-  <a href="https://github.com/chen08209/FlClash/releases/latest"><img alt="Get it on GitHub" src="snapshots/get-it-on-github.svg" height="56"></a>
-</p>
-
-**Homebrew**
-
-```bash
-brew tap chen08209/tap
-brew install --cask flclash
-```
-
-**macOS 首次打开**
-
-应用未经 Apple 公证，macOS 第一次会拒绝打开。拖进“应用程序”后运行
-`xattr -dr com.apple.quarantine /Applications/FlClash*.app`，或在“系统设置 > 隐私与安全性”里点“仍要打开”。之后的更新在应用内直接安装。
-
-**Linux 托盘图标**
-
-托盘图标是 StatusNotifierItem。KDE Plasma、XFCE 和多数面板直接显示；GNOME 需要安装 AppIndicator and KStatusNotifierItem Support 扩展。
-
-**无人值守的桌面环境**
-
-FlClash 要在免责声明被接受后才会启动核心。在容器等无人点击的环境里，可在应用的环境变量中设置
-`FLCLASH_ACCEPT_DISCLAIMER=1`，首次启动时即视为接受。
+原 Clash 的订阅、代理组、节点选择和复杂规则编辑流程已被有意移除。本应用不是通用 Clash 客户端。
 
 ## 使用
 
-**通过链接导入配置。** 打开下面格式的链接，即可把订阅导入 FlClash。`clashmeta://` 和 `flclash://` 开头的链接同样可用。
+1. 打开 **账号**，添加 aTrust 或 EasyConnect 账号。
+2. 填写 HTTPS 网关地址、用户名和密码；aTrust 还需要填写登录域。
+3. 选择账号后回到仪表盘连接。
+4. 如果服务器要求短信、TOTP 或 RADIUS 验证码，在弹窗中输入。
+5. 在桌面端保持系统代理开启，让应用自动使用本地 HTTP/SOCKS 混合监听端口。
 
-```text
-clash://install-config?url=<经过 URL 编码的订阅链接>
-```
-
-**Android 自动化。** Tasker、MacroDroid 等应用可以用下面的 Action 启动 Activity，从而启动、停止或切换代理：
-
-```text
-com.follow.clash.action.START
-com.follow.clash.action.STOP
-com.follow.clash.action.TOGGLE
-```
-
-在电脑上也可以通过 adb 触发：
-
-```bash
-adb shell am start -a com.follow.clash.action.TOGGLE
-```
+很多 EasyConnect 部署使用私有证书。除非明确信任该网关，不要为账号开启 **允许未验证的证书**。
 
 ## 从源码构建
 
-需要 [Flutter](https://docs.flutter.dev/get-started/install) 3.50（正式版构建使用 3.50.1）、[Go](https://go.dev/dl/) 1.27，
-以及通过 rustup 安装的 [Rust](https://rustup.rs/)。桌面端需要在对应系统上构建，Android 在任意系统上都能构建。
+需要 [Flutter](https://docs.flutter.dev/get-started/install) 3.50（发布构建使用 3.50.1）、[Go](https://go.dev/dl/) 1.27 和 [Rust](https://rustup.rs/)。除 Android 可跨平台构建外，各桌面平台需要在对应系统上构建。
 
 ```bash
-git clone --recursive https://github.com/chen08209/FlClash.git
-cd FlClash
+git clone --recursive https://github.com/ClosedWHU/flutter-sangfor-app.git
+cd flutter-sangfor-app
 flutter pub get
 dart run tool/package.dart android   # 或 windows、macos、linux
 ```
 
-安装包输出到 `dist/`。Go 内核和 Rust 库会在 Flutter 构建过程中一并编译。
+产物位于 `dist/`。从 FlClash 继承的原生辅助库会随 Flutter 构建一起编译。
 
-| 平台 | 额外依赖 |
-| --- | --- |
-| Android | 带 NDK 的 Android SDK。加上 `--arch arm64` 可以只构建单个 ABI。 |
-| Windows | 编译内核用的 GCC（MinGW-w64），以及打包安装程序用的 [Inno Setup](https://jrsoftware.org/isinfo.php) 6。 |
-| macOS | Xcode 与 Node.js。脚本会通过 npm 安装 `appdmg`。 |
-| Linux | Debian 或 Ubuntu。脚本会用 apt 安装构建所需的软件包，并下载 `appimagetool`。 |
+## 状态
 
-其余选项可以运行 `dart run tool/package.dart --help` 查看，例如用 `--targets` 只构建部分安装包格式，用 `--dry-run` 列出这次会生成的文件。
+深信服协议实现是独立且实验性的。不同网关版本、认证策略和资源下发配置之间可能存在差异。当前桌面端通过本地系统代理转发；flutter_sangfor 可能支持的移动端 VPN 服务集成尚未接入这个外壳。请在获得授权的服务器上验证后再投入实际使用。
 
-## 支持
+## 致谢
 
-给仓库点一个 Star 是支持项目最简单的方式。问题讨论和更新通知请关注 [Telegram 频道](https://t.me/FlClash)，
-Bug 与功能建议请提交到 [GitHub Issues](https://github.com/chen08209/FlClash/issues)。
+本项目组合并改进了以下项目的工作：
 
-<a href="https://star-history.com/#chen08209/FlClash&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=chen08209/FlClash&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=chen08209/FlClash&type=Date" width="640">
-  </picture>
-</a>
+- [chen08209/FlClash](https://github.com/chen08209/FlClash) —— 本客户端所基于的应用外壳、界面系统和平台集成。
+- [TsinbeiLabs/flutter_sangfor](https://github.com/TsinbeiLabs/flutter_sangfor) —— Dart 深信服协议、认证、隧道和资源分流实现。
+- [Mythologyli/zju-connect](https://github.com/Mythologyli/zju-connect) —— aTrust L3 隧道、逐流认证、连接跟踪和 TCP 隧道参考。
+- [GayStudio/EasierConnect](https://github.com/GayStudio/EasierConnect) —— EasyConnect XML 控制面参考。
+- [lyc8503/NJUConnect](https://github.com/lyc8503/NJUConnect) —— EasyConnect 控制面参考。
+- [Yan233th/SHIEP-Pipeline](https://github.com/Yan233th/SHIEP-Pipeline) —— EasyConnect token、Query-IP、RX/TX 流和心跳参考。
+- [WireGuard/wintun](https://www.wintun.net/) —— Windows TUN 适配器参考和运行时组件。
+- [xiaobaigroup/ClashBox](https://github.com/xiaobaigroup/ClashBox) —— HarmonyOS NEXT VPN 架构参考。
 
 ## 许可证
 
-FlClash 以 [GPL-3.0 协议](LICENSE)发布。
+Sangfor Connect 以 [GPL-3.0 license](LICENSE) 发布。

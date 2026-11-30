@@ -4338,4 +4338,74 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Les conditions d’un même champ en demandent une seule, celles de champs différents toutes.';
+
+  @override
+  String get accounts => 'Comptes';
+
+  @override
+  String get addAccount => 'Ajouter un compte';
+
+  @override
+  String get editAccount => 'Modifier le compte';
+
+  @override
+  String get noAccounts => 'Aucun compte';
+
+  @override
+  String get accountsEmptyDesc =>
+      'Ajoutez un compte aTrust ou EasyConnect pour vous connecter.';
+
+  @override
+  String get accountType => 'Type';
+
+  @override
+  String get loginDomain => 'Domaine de connexion';
+
+  @override
+  String get allowUnverifiedCertificates =>
+      'Autoriser les certificats non vérifiés';
+
+  @override
+  String get allowUnverifiedCertificatesDesc =>
+      'Activez cette option uniquement pour un serveur privé de confiance.';
+
+  @override
+  String get verificationCode => 'Code de vérification';
+
+  @override
+  String get connectFailed => 'Échec de la connexion';
+
+  @override
+  String get disconnecting => 'Déconnexion';
+
+  @override
+  String get connectionError => 'Erreur de connexion';
+
+  @override
+  String get noAccountSelected => 'Aucun compte sélectionné';
+
+  @override
+  String get virtualAddress => 'IP virtuelle';
+
+  @override
+  String get localProxy => 'Proxy local';
+
+  @override
+  String get routedResources => 'Ressources routées';
+
+  @override
+  String get splitTunneling => 'Routage des ressources du serveur';
+
+  @override
+  String get splitTunnelingDesc =>
+      'Les ressources publiées par le serveur passent par le VPN, le reste en direct.';
+
+  @override
+  String get connect => 'Connecter';
+
+  @override
+  String get disconnect => 'Déconnecter';
+
+  @override
+  String get switchAccount => 'Changer de compte';
 }

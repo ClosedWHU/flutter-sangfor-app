@@ -1,5 +1,5 @@
 name: fl_clash
-description: A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.
+description: A multi-platform aTrust and EasyConnect client built on the FlClash interface.
 publish_to: 'none'
 version: 0.9.5+2026110401
 environment:
@@ -46,6 +46,9 @@ dependencies:
   flutter_cache_manager: ^3.4.5
   crypto: ^3.0.7
   yaml: ^3.1.4
+  flutter_sangfor: ^0.0.15
+  flutter_sangfor_atrust: ^0.0.15
+  flutter_sangfor_easy_connect: ^0.0.15
   drift: ^2.35.1
   drift_flutter: ^0.3.1
   rust_api:

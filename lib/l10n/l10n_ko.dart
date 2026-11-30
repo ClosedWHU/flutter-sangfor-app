@@ -4161,4 +4161,70 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get httpConditionTip =>
       '같은 필드의 조건은 하나만 맞으면 되고, 다른 필드의 조건은 모두 맞아야 합니다.';
+
+  @override
+  String get accounts => '계정';
+
+  @override
+  String get addAccount => '계정 추가';
+
+  @override
+  String get editAccount => '계정 편집';
+
+  @override
+  String get noAccounts => '계정 없음';
+
+  @override
+  String get accountsEmptyDesc => 'aTrust 또는 EasyConnect 계정을 추가해 연결하세요.';
+
+  @override
+  String get accountType => '유형';
+
+  @override
+  String get loginDomain => '로그인 도메인';
+
+  @override
+  String get allowUnverifiedCertificates => '검증되지 않은 인증서 허용';
+
+  @override
+  String get allowUnverifiedCertificatesDesc => '신뢰하는 비공개 서버에서만 사용하세요.';
+
+  @override
+  String get verificationCode => '인증 코드';
+
+  @override
+  String get connectFailed => '연결 실패';
+
+  @override
+  String get disconnecting => '연결 해제 중';
+
+  @override
+  String get connectionError => '연결 오류';
+
+  @override
+  String get noAccountSelected => '선택된 계정 없음';
+
+  @override
+  String get virtualAddress => '가상 IP';
+
+  @override
+  String get localProxy => '로컬 프록시';
+
+  @override
+  String get routedResources => '라우팅되는 리소스';
+
+  @override
+  String get splitTunneling => '서버 리소스 라우팅';
+
+  @override
+  String get splitTunnelingDesc => '서버가 내려준 리소스는 VPN을 사용하고 다른 트래픽은 직접 연결합니다.';
+
+  @override
+  String get connect => '연결';
+
+  @override
+  String get disconnect => '연결 해제';
+
+  @override
+  String get switchAccount => '계정 전환';
 }

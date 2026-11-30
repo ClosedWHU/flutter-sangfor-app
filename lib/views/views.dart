@@ -1,8 +1,10 @@
 export 'about.dart';
+export 'accounts/accounts.dart';
 export 'access.dart';
 export 'backup_and_restore.dart';
 export 'connection/requests.dart';
 export 'dashboard/dashboard.dart';
+export 'dashboard/sangfor_dashboard.dart';
 export 'developer.dart';
 export 'disclaimer.dart';
 export 'logs.dart';

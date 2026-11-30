@@ -17,40 +17,12 @@ class Navigation implements NavigationPort {
       NavigationItem(
         glyph: AppGlyphs.dashboard,
         label: PageLabel.dashboard,
-        builder: (_) => const DashboardView(),
-      ),
-      NavigationItem(
-        glyph: AppGlyphs.proxies,
-        label: PageLabel.proxies,
-        builder: (_) => const ProxiesView(),
-        modes: hasProxies
-            ? [NavigationItemMode.mobile, NavigationItemMode.desktop]
-            : [],
-      ),
-      NavigationItem(
-        glyph: AppGlyphs.requests,
-        label: PageLabel.requests,
-        builder: (_) => const RequestsView(),
-        modes: capturing
-            ? [NavigationItemMode.desktop, NavigationItemMode.mobile]
-            : [NavigationItemMode.desktop, NavigationItemMode.moreFull],
+        builder: (_) => const SangforDashboardView(),
       ),
       NavigationItem(
         glyph: AppGlyphs.profiles,
         label: PageLabel.profiles,
-        builder: (_) => const ProfilesView(),
-      ),
-      NavigationItem(
-        glyph: AppGlyphs.resources,
-        label: PageLabel.resources,
-        builder: (_) => const ResourcesView(),
-        modes: [NavigationItemMode.more],
-      ),
-      NavigationItem(
-        glyph: AppGlyphs.logs,
-        label: PageLabel.logs,
-        builder: (_) => const LogsView(),
-        modes: openLogs ? [NavigationItemMode.more] : [],
+        builder: (_) => const AccountsView(),
       ),
       NavigationItem(
         glyph: AppGlyphs.tools,

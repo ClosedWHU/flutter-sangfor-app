@@ -4036,4 +4036,70 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get httpConditionTip => '同一字段的条件满足其一即可，不同字段的都要满足。';
+
+  @override
+  String get accounts => '账号';
+
+  @override
+  String get addAccount => '添加账号';
+
+  @override
+  String get editAccount => '编辑账号';
+
+  @override
+  String get noAccounts => '暂无账号';
+
+  @override
+  String get accountsEmptyDesc => '添加 aTrust 或 EasyConnect 账号后即可连接。';
+
+  @override
+  String get accountType => '类型';
+
+  @override
+  String get loginDomain => '登录域';
+
+  @override
+  String get allowUnverifiedCertificates => '允许未验证的证书';
+
+  @override
+  String get allowUnverifiedCertificatesDesc => '仅在信任该私有服务器时开启。';
+
+  @override
+  String get verificationCode => '验证码';
+
+  @override
+  String get connectFailed => '连接失败';
+
+  @override
+  String get disconnecting => '正在断开';
+
+  @override
+  String get connectionError => '连接错误';
+
+  @override
+  String get noAccountSelected => '未选择账号';
+
+  @override
+  String get virtualAddress => '虚拟 IP';
+
+  @override
+  String get localProxy => '本地代理';
+
+  @override
+  String get routedResources => '代理资源数';
+
+  @override
+  String get splitTunneling => '服务器资源分流';
+
+  @override
+  String get splitTunnelingDesc => '服务器下发名单内的资源走 VPN，其他流量直连。';
+
+  @override
+  String get connect => '连接';
+
+  @override
+  String get disconnect => '断开连接';
+
+  @override
+  String get switchAccount => '切换账号';
 }

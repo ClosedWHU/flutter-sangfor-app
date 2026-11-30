@@ -155,9 +155,6 @@ class Bootstrap {
   Future<void> _initApp() async {
     unawaited(_container.read(systemActionProvider.notifier).updateTray());
     unawaited(
-      _container.read(profilesActionProvider.notifier).autoUpdateProfiles(),
-    );
-    unawaited(
       _container.read(commonActionProvider.notifier).settleUpdateDownloads(),
     );
     unawaited(_container.read(commonActionProvider.notifier).autoCheckUpdate());
@@ -180,13 +177,7 @@ class Bootstrap {
         _container.read(patchClashConfigProvider).mixedPort,
       );
     }
-    await _container.read(coreActionProvider.notifier).startCore();
-    if (!_bootDecision.isDegraded) {
-      await _container.read(setupActionProvider.notifier).initStatus();
-    }
     _container.read(initProvider.notifier).value = true;
-    unawaited(_container.read(resourcesActionProvider.notifier).autoUpdate());
-    unawaited(_container.read(mitmModulesActionProvider.notifier).autoUpdate());
     await bootGuard.markRunning();
     unawaited(_container.read(locationPermissionsProvider.notifier).refresh());
   }

@@ -7529,6 +7529,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Conditions on one field match any of them, on different fields all.'**
   String get httpConditionTip;
+
+  /// No description provided for @accounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Accounts'**
+  String get accounts;
+
+  /// No description provided for @addAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Add account'**
+  String get addAccount;
+
+  /// No description provided for @editAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit account'**
+  String get editAccount;
+
+  /// No description provided for @noAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'No accounts'**
+  String get noAccounts;
+
+  /// No description provided for @accountsEmptyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an aTrust or EasyConnect account to connect.'**
+  String get accountsEmptyDesc;
+
+  /// No description provided for @accountType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get accountType;
+
+  /// No description provided for @loginDomain.
+  ///
+  /// In en, this message translates to:
+  /// **'Login domain'**
+  String get loginDomain;
+
+  /// No description provided for @allowUnverifiedCertificates.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow unverified certificates'**
+  String get allowUnverifiedCertificates;
+
+  /// No description provided for @allowUnverifiedCertificatesDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Only enable this for a private server you trust.'**
+  String get allowUnverifiedCertificatesDesc;
+
+  /// No description provided for @verificationCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification code'**
+  String get verificationCode;
+
+  /// No description provided for @connectFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection failed'**
+  String get connectFailed;
+
+  /// No description provided for @disconnecting.
+  ///
+  /// In en, this message translates to:
+  /// **'Disconnecting'**
+  String get disconnecting;
+
+  /// No description provided for @connectionError.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection error'**
+  String get connectionError;
+
+  /// No description provided for @noAccountSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'No account selected'**
+  String get noAccountSelected;
+
+  /// No description provided for @virtualAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Virtual IP'**
+  String get virtualAddress;
+
+  /// No description provided for @localProxy.
+  ///
+  /// In en, this message translates to:
+  /// **'Local proxy'**
+  String get localProxy;
+
+  /// No description provided for @routedResources.
+  ///
+  /// In en, this message translates to:
+  /// **'Routed resources'**
+  String get routedResources;
+
+  /// No description provided for @splitTunneling.
+  ///
+  /// In en, this message translates to:
+  /// **'Server resource routing'**
+  String get splitTunneling;
+
+  /// No description provided for @splitTunnelingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Server-issued resources use the VPN tunnel; other traffic connects directly.'**
+  String get splitTunnelingDesc;
+
+  /// No description provided for @connect.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect'**
+  String get connect;
+
+  /// No description provided for @disconnect.
+  ///
+  /// In en, this message translates to:
+  /// **'Disconnect'**
+  String get disconnect;
+
+  /// No description provided for @switchAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch account'**
+  String get switchAccount;
 }
 
 class _AppLocalizationsDelegate

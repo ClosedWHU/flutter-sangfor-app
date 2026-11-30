@@ -4083,4 +4083,70 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get httpConditionTip => '同じフィールドの条件はいずれか一つ、異なるフィールドの条件はすべてに一致します。';
+
+  @override
+  String get accounts => 'アカウント';
+
+  @override
+  String get addAccount => 'アカウントを追加';
+
+  @override
+  String get editAccount => 'アカウントを編集';
+
+  @override
+  String get noAccounts => 'アカウントがありません';
+
+  @override
+  String get accountsEmptyDesc => 'aTrust または EasyConnect アカウントを追加して接続します。';
+
+  @override
+  String get accountType => 'タイプ';
+
+  @override
+  String get loginDomain => 'ログインドメイン';
+
+  @override
+  String get allowUnverifiedCertificates => '未検証の証明書を許可';
+
+  @override
+  String get allowUnverifiedCertificatesDesc => '信頼できるプライベートサーバーでのみ有効にしてください。';
+
+  @override
+  String get verificationCode => '認証コード';
+
+  @override
+  String get connectFailed => '接続に失敗しました';
+
+  @override
+  String get disconnecting => '切断中';
+
+  @override
+  String get connectionError => '接続エラー';
+
+  @override
+  String get noAccountSelected => 'アカウントが選択されていません';
+
+  @override
+  String get virtualAddress => '仮想 IP';
+
+  @override
+  String get localProxy => 'ローカルプロキシ';
+
+  @override
+  String get routedResources => 'ルーティングされるリソース';
+
+  @override
+  String get splitTunneling => 'サーバーリソースルーティング';
+
+  @override
+  String get splitTunnelingDesc => 'サーバー配布のリソースは VPN を使用し、他の通信は直接接続します。';
+
+  @override
+  String get connect => '接続';
+
+  @override
+  String get disconnect => '切断';
+
+  @override
+  String get switchAccount => 'アカウントを切り替え';
 }

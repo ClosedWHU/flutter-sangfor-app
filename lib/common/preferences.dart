@@ -179,6 +179,16 @@ class Preferences {
     await sharedPreferencesIns?.setString(bootRecordKey, json.encode(record));
   }
 
+  Future<String?> getSangforAccountsJson() async {
+    final sharedPreferencesIns = await _store.value;
+    return sharedPreferencesIns?.getString(sangforAccountsKey);
+  }
+
+  Future<void> saveSangforAccountsJson(String value) async {
+    final sharedPreferencesIns = await _store.value;
+    await sharedPreferencesIns?.setString(sangforAccountsKey, value);
+  }
+
   Future<void> clearPreferences() async {
     final sharedPreferencesIns = await _store.value;
     await sharedPreferencesIns?.clear();

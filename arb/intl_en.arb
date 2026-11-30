@@ -1421,5 +1421,27 @@
       }
     }
   },
-  "httpConditionTip": "Conditions on one field match any of them, on different fields all."
+  "httpConditionTip": "Conditions on one field match any of them, on different fields all.",
+  "accounts": "Accounts",
+  "addAccount": "Add account",
+  "editAccount": "Edit account",
+  "noAccounts": "No accounts",
+  "accountsEmptyDesc": "Add an aTrust or EasyConnect account to connect.",
+  "accountType": "Type",
+  "loginDomain": "Login domain",
+  "allowUnverifiedCertificates": "Allow unverified certificates",
+  "allowUnverifiedCertificatesDesc": "Only enable this for a private server you trust.",
+  "verificationCode": "Verification code",
+  "connectFailed": "Connection failed",
+  "disconnecting": "Disconnecting",
+  "connectionError": "Connection error",
+  "noAccountSelected": "No account selected",
+  "virtualAddress": "Virtual IP",
+  "localProxy": "Local proxy",
+  "routedResources": "Routed resources",
+  "splitTunneling": "Server resource routing",
+  "splitTunnelingDesc": "Server-issued resources use the VPN tunnel; other traffic connects directly.",
+  "connect": "Connect",
+  "disconnect": "Disconnect",
+  "switchAccount": "Switch account"
 }

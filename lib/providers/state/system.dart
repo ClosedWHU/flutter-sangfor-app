@@ -60,7 +60,10 @@ setupPatch(Ref ref) {
 
 @riverpod
 TrayState trayState(Ref ref) {
-  final isStart = ref.watch(runTimeProvider.select((state) => state != null));
+  final runtime = ref.watch(sangforRuntimeProvider);
+  final coreStarted = ref.watch(
+    runTimeProvider.select((state) => state != null),
+  );
   final systemProxy = ref.watch(
     networkSettingProvider.select((state) => state.systemProxy),
   );
@@ -90,12 +93,12 @@ TrayState trayState(Ref ref) {
 
   return TrayState(
     mode: clashConfig.mode,
-    port: clashConfig.mixedPort,
+    port: runtime.proxyPort ?? (coreStarted ? clashConfig.mixedPort : 0),
     autoLaunch: appSetting.autoLaunch,
     systemProxy: systemProxy,
     tunEnable: clashConfig.tunEnable,
-    isStart: isStart,
-    suspended: isStart && suspended,
+    isStart: runtime.isConnected || coreStarted,
+    suspended: (runtime.isConnected || coreStarted) && suspended,
     groups: groups,
     selectedMap: selectedMap,
     showTrayTitle: appSetting.showTrayTitle,
@@ -259,6 +262,7 @@ Future<VpnOptions> vpnOptions(Ref ref) async {
     ),
   );
   final vpnSetting = ref.watch(vpnSettingProvider);
+  final runtime = ref.watch(sangforRuntimeProvider);
   final safeMode = ref.watch(safeModeProvider);
   final routeAddress = ref.watch(vpnRouteAddressProvider.future);
   final modules = ref.watch(mitmModuleNetworkProvider.future);
@@ -270,7 +274,7 @@ Future<VpnOptions> vpnOptions(Ref ref) async {
     // mixed port is left to TUN instead of declared as the system proxy.
     systemProxy:
         vpnSetting.systemProxy && !networkSetting.authenticated && !safeMode,
-    port: clashConfig.mixedPort,
+    port: runtime.proxyPort ?? clashConfig.mixedPort,
     ipv6: vpnSetting.ipv6,
     dnsHijacking: vpnSetting.dnsHijacking,
     accessControlProps: vpnSetting.accessControlProps,
