@@ -127,7 +127,7 @@
   "project": "Projet",
   "core": "Cœur",
   "tabAnimation": "Animation des onglets",
-  "desc": "Un client proxy multiplateforme basé sur ClashMeta, simple d’utilisation, open source et sans publicité.",
+  "desc": "Un client multiplateforme aTrust et EasyConnect construit sur l’interface FlClash.",
   "startVpn": "Démarrage du VPN…",
   "stopVpn": "Arrêt du VPN…",
   "localNetworkDeniedTip": "Autorisation du réseau local refusée : la pile gvisor est utilisée, le LAN est inaccessible.",
@@ -1257,5 +1257,6 @@
   "splitTunnelingDesc": "Les ressources publiées par le serveur passent par le VPN, le reste en direct.",
   "connect": "Connecter",
   "disconnect": "Déconnecter",
-  "switchAccount": "Changer de compte"
+  "switchAccount": "Changer de compte",
+  "serverAddressTip": "Veuillez saisir une adresse de serveur Sangfor valide"
 }

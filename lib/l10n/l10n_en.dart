@@ -416,7 +416,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get desc =>
-      'A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.';
+      'A multi-platform aTrust and EasyConnect client built on the FlClash interface.';
 
   @override
   String get startVpn => 'Starting VPN…';
@@ -4357,4 +4357,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get switchAccount => 'Switch account';
+
+  @override
+  String get serverAddressTip => 'Please enter a valid Sangfor server address';
 }

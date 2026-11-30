@@ -127,7 +127,7 @@
   "project": "プロジェクト",
   "core": "コア",
   "tabAnimation": "タブアニメーション",
-  "desc": "ClashMetaベースのマルチプラットフォーム対応プロキシクライアント。シンプルで使いやすく、オープンソースで広告もありません。",
+  "desc": "FlClashのインターフェースを基にしたマルチプラットフォーム対応aTrust / EasyConnectクライアント。",
   "startVpn": "VPNを起動しています…",
   "stopVpn": "VPNを停止しています…",
   "localNetworkDeniedTip": "ローカルネットワークの権限が拒否されたため gvisor スタックを使用します。LAN にはアクセスできません。",
@@ -1257,5 +1257,6 @@
   "splitTunnelingDesc": "サーバー配布のリソースは VPN を使用し、他の通信は直接接続します。",
   "connect": "接続",
   "disconnect": "切断",
-  "switchAccount": "アカウントを切り替え"
+  "switchAccount": "アカウントを切り替え",
+  "serverAddressTip": "有効なSangforサーバーアドレスを入力してください"
 }

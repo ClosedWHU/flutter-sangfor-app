@@ -402,7 +402,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get desc =>
-      'ClashMeta 기반의 멀티 플랫폼 프록시 클라이언트로, 간편하게 사용할 수 있으며 오픈 소스이고 광고가 없습니다.';
+      'FlClash 인터페이스를 기반으로 한 멀티 플랫폼 aTrust / EasyConnect 클라이언트입니다.';
 
   @override
   String get startVpn => 'VPN 시작 중…';
@@ -4227,4 +4227,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get switchAccount => '계정 전환';
+
+  @override
+  String get serverAddressTip => '올바른 Sangfor 서버 주소를 입력하세요';
 }

@@ -1,4 +1,4 @@
-display_name: FlClash
+display_name: Sangfor Connect
 package_name: FlClash
 maintainer:
   name: chen08209
@@ -32,7 +32,7 @@ keywords:
   - ClashMeta
   - Proxy
 
-generic_name: FlClash
+generic_name: Sangfor Connect
 
 categories:
   - Network

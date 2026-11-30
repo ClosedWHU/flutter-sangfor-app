@@ -403,7 +403,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get desc =>
-      'ClashMetaベースのマルチプラットフォーム対応プロキシクライアント。シンプルで使いやすく、オープンソースで広告もありません。';
+      'FlClashのインターフェースを基にしたマルチプラットフォーム対応aTrust / EasyConnectクライアント。';
 
   @override
   String get startVpn => 'VPNを起動しています…';
@@ -4149,4 +4149,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get switchAccount => 'アカウントを切り替え';
+
+  @override
+  String get serverAddressTip => '有効なSangforサーバーアドレスを入力してください';
 }

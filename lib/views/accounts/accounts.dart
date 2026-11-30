@@ -168,7 +168,7 @@ class _AccountFormState extends ConsumerState<AccountForm> {
   ({_AccountField field, String message})? _issue(AppLocalizations l) {
     final server = Uri.tryParse(_serverController.text.trim());
     if (server == null || server.scheme != 'https' || server.host.isEmpty) {
-      return (field: _AccountField.server, message: l.addressTip);
+      return (field: _AccountField.server, message: l.serverAddressTip);
     }
     if (_usernameController.text.trim().isEmpty) {
       return (field: _AccountField.username, message: l.emptyTip(l.username));

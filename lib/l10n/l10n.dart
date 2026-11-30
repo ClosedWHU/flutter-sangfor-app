@@ -879,7 +879,7 @@ abstract class AppLocalizations {
   /// No description provided for @desc.
   ///
   /// In en, this message translates to:
-  /// **'A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.'**
+  /// **'A multi-platform aTrust and EasyConnect client built on the FlClash interface.'**
   String get desc;
 
   /// No description provided for @startVpn.
@@ -7661,6 +7661,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Switch account'**
   String get switchAccount;
+
+  /// No description provided for @serverAddressTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter a valid Sangfor server address'**
+  String get serverAddressTip;
 }
 
 class _AppLocalizationsDelegate

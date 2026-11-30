@@ -127,7 +127,7 @@
   "project": "Проект",
   "core": "Ядро",
   "tabAnimation": "Анимация вкладок",
-  "desc": "Многоплатформенный прокси-клиент на основе ClashMeta: простой и удобный, с открытым исходным кодом и без рекламы.",
+  "desc": "Многоплатформенный клиент aTrust и EasyConnect на основе интерфейса FlClash.",
   "startVpn": "Запуск VPN…",
   "stopVpn": "Остановка VPN…",
   "localNetworkDeniedTip": "Доступ к локальной сети запрещён: используется стек gvisor, локальная сеть недоступна.",
@@ -1257,5 +1257,6 @@
   "splitTunnelingDesc": "     VPN,   .",
   "connect": "",
   "disconnect": "",
-  "switchAccount": " "
+  "switchAccount": " ",
+  "serverAddressTip": "Введите корректный адрес сервера Sangfor"
 }

@@ -400,7 +400,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tabAnimation => '选项卡动画';
 
   @override
-  String get desc => '基于ClashMeta的多平台代理客户端，简单易用，开源无广告。';
+  String get desc => '基于 FlClash 界面的多平台 aTrust / EasyConnect 客户端。';
 
   @override
   String get startVpn => '正在启动VPN…';
@@ -4102,4 +4102,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get switchAccount => '切换账号';
+
+  @override
+  String get serverAddressTip => '请输入有效的 Sangfor 服务器地址';
 }

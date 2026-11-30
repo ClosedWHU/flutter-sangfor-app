@@ -127,7 +127,7 @@
   "project": "项目",
   "core": "内核",
   "tabAnimation": "选项卡动画",
-  "desc": "基于ClashMeta的多平台代理客户端，简单易用，开源无广告。",
+  "desc": "基于 FlClash 界面的多平台 aTrust / EasyConnect 客户端。",
   "startVpn": "正在启动VPN…",
   "stopVpn": "正在停止VPN…",
   "localNetworkDeniedTip": "本地网络权限被拒绝：已改用 gvisor 栈，局域网无法访问。",
@@ -1257,5 +1257,6 @@
   "splitTunnelingDesc": "服务器下发名单内的资源走 VPN，其他流量直连。",
   "connect": "连接",
   "disconnect": "断开连接",
-  "switchAccount": "切换账号"
+  "switchAccount": "切换账号",
+  "serverAddressTip": "请输入有效的 Sangfor 服务器地址"
 }
