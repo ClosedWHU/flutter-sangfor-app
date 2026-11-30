@@ -61,7 +61,6 @@ class AboutView extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final appLocalizations = context.appLocalizations;
     final isLoading = ref.watch(loadingProvider(LoadingTag.checkUpdate));
-    final badgeRowHeight = _GlyphBadge.rowHeightOf(context);
     return Scaffold(
       isLoading: isLoading,
       title: appLocalizations.about,
@@ -88,35 +87,6 @@ class AboutView extends ConsumerWidget {
           ),
           const SizedBox(height: 8),
           generateSection(
-            title: appLocalizations.update,
-            items: [
-              ConfigToggleItem(
-                leading: const _GlyphBadge(glyph: AppGlyphs.autoCheckUpdate),
-                minHeight: badgeRowHeight,
-                title: (l) => l.autoCheckUpdate,
-                selector: appSettingProvider.select(
-                  (state) => state.autoCheckUpdate,
-                ),
-                onChanged: (ref, value) => ref
-                    .read(appSettingProvider.notifier)
-                    .update((state) => state.copyWith(autoCheckUpdate: value)),
-              ),
-              ConfigOptionsItem<UpdateChannel>(
-                leading: const _GlyphBadge(glyph: AppGlyphs.updateChannel),
-                minHeight: badgeRowHeight,
-                title: (l) => l.updateChannel,
-                options: UpdateChannel.values,
-                textBuilder: (channel) => channel.label,
-                selector: appSettingProvider.select(
-                  (state) => state.updateChannel,
-                ),
-                onChanged: (ref, value) => ref
-                    .read(appSettingProvider.notifier)
-                    .update((state) => state.copyWith(updateChannel: value)),
-              ),
-            ],
-          ),
-          generateSection(
             title: appLocalizations.more,
             items: [
               _buildLinkItem(
@@ -127,15 +97,15 @@ class AboutView extends ConsumerWidget {
               ),
               _buildLinkItem(
                 glyph: AppGlyphs.cpu,
-                title: appLocalizations.core,
-                url: 'https://github.com/chen08209/Clash.Meta/tree/FlClash',
-                label: 'github.com/chen08209/Clash.Meta',
+                title: 'FlClash',
+                url: 'https://github.com/chen08209/FlClash',
+                label: 'github.com/chen08209/FlClash',
               ),
               _buildLinkItem(
-                glyph: AppGlyphs.send,
-                title: 'Telegram',
-                url: 'https://t.me/FlClash',
-                label: 't.me/FlClash',
+                glyph: AppGlyphs.code,
+                title: 'flutter_sangfor',
+                url: 'https://github.com/TsinbeiLabs/flutter_sangfor',
+                label: 'github.com/TsinbeiLabs/flutter_sangfor',
               ),
             ],
           ),
@@ -288,11 +258,6 @@ class _GlyphBadge extends StatelessWidget {
   final Glyph glyph;
 
   const _GlyphBadge({required this.glyph});
-
-  /// A row with a subtitle stands this tall around the badge, so a row
-  /// without one takes the height too to keep the same margins.
-  static double rowHeightOf(BuildContext context) =>
-      MeasureScope.of(context).listTwoLineRowHeight(ListTextScope.of(context));
 
   @override
   Widget build(BuildContext context) {
