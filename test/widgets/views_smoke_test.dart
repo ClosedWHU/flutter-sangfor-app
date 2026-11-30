@@ -1,4 +1,3 @@
-import 'package:fl_clash/common/common.dart';
 import 'package:fl_clash/enum/enum.dart';
 import 'package:fl_clash/features/form/form.dart';
 import 'package:fl_clash/models/models.dart';
@@ -28,7 +27,6 @@ import 'package:fl_clash/views/proxies/list.dart';
 import 'package:fl_clash/views/proxies/tab.dart';
 import 'package:fl_clash/views/theme.dart';
 import 'package:fl_clash/views/views.dart';
-import 'package:fl_clash/views/navigation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -46,7 +44,8 @@ Finder _portField(String label) => find.descendant(
 
 void main() {
   final cases = <String, Widget>{
-    'dashboard': const DashboardView(),
+    'dashboard': const SangforDashboardView(),
+    'accounts': const AccountsView(),
     'proxies': const ProxiesView(),
     'profiles': const ProfilesView(),
     'requests': const RequestsView(),
@@ -119,8 +118,6 @@ void main() {
   final toolDestinations = <String, Type>{
     'Theme': ThemeView,
     'Backup and restore': BackupAndRestore,
-    'General': GeneralView,
-    'Advanced configuration': AdvancedConfigView,
   };
 
   for (final entry in toolDestinations.entries) {
@@ -160,101 +157,6 @@ void main() {
       expect(tester.takeException(), null);
     });
   }
-
-  testWidgets('tools opens the logs without rebuilding for each log', (
-    tester,
-  ) async {
-    const window = Size(1400, 1000);
-    tester.view.physicalSize = window;
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.resetPhysicalSize);
-    addTearDown(tester.view.resetDevicePixelRatio);
-
-    final container = ProviderContainer(
-      overrides: [profilesProvider.overrideWith(TestProfiles.new)],
-    );
-    addTearDown(container.dispose);
-    globalState.container = container;
-    navigationPort = navigation;
-    addTearDown(() => navigationPort = null);
-    container.read(viewSizeProvider.notifier).update((_) => window);
-    container
-        .read(appSettingProvider.notifier)
-        .update((state) => state.copyWith(openLogs: true));
-    final logs = container.read(logsProvider.notifier);
-    for (var i = 0; i < 3; i++) {
-      logs.add(Log(payload: 'log $i', dateTime: '2024-01-01 12:00:0$i'));
-    }
-
-    await tester.pumpWidget(
-      UncontrolledProviderScope(
-        container: container,
-        child: const TestApp(child: ToolsView()),
-      ),
-    );
-    await tester.pump();
-
-    var rebuilt = 0;
-    debugOnRebuildDirtyWidget = (element, _) {
-      if (element.findAncestorWidgetOfExactType<ToolsView>() != null) {
-        rebuilt++;
-      }
-    };
-    addTearDown(() => debugOnRebuildDirtyWidget = null);
-    logs.add(const Log(payload: 'log 3', dateTime: '2024-01-01 12:00:03'));
-    await tester.pump();
-    debugOnRebuildDirtyWidget = null;
-    expect(rebuilt, 0);
-
-    await tester.tap(find.text('Logs'));
-    await tester.pumpAndSettle();
-
-    expect(find.byType(LogsView), findsOneWidget);
-    expect(tester.takeException(), null);
-  });
-
-  testWidgets('custom resources list directly in advanced config', (
-    tester,
-  ) async {
-    tester.view.physicalSize = const Size(1400, 1000);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.resetPhysicalSize);
-    addTearDown(tester.view.resetDevicePixelRatio);
-
-    final container = ProviderContainer(
-      overrides: [profilesProvider.overrideWith(TestProfiles.new)],
-    );
-    addTearDown(container.dispose);
-    globalState.container = container;
-    container
-        .read(viewSizeProvider.notifier)
-        .update((_) => const Size(1400, 1000));
-
-    await tester.pumpWidget(
-      UncontrolledProviderScope(
-        container: container,
-        child: const TestApp(child: ToolsView()),
-      ),
-    );
-    await tester.pump();
-
-    final advanced = find.text('Advanced configuration');
-    await tester.scrollUntilVisible(
-      advanced,
-      500,
-      scrollable: find.byType(Scrollable).first,
-    );
-    await tester.tap(advanced);
-    await tester.pumpAndSettle();
-
-    expect(find.text('Custom'), findsOneWidget);
-
-    await tester.tap(find.text('Filters'));
-    await tester.pumpAndSettle();
-
-    expect(find.byType(FiltersView), findsOneWidget);
-    expect(tester.takeException(), null);
-  });
 
   testWidgets('user agent item opens the page that applies a preset', (
     tester,

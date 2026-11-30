@@ -207,6 +207,18 @@ class Dialogs {
     );
   }
 
+  Future<String?> showVerificationCodeInput() {
+    final appLocalizations = currentAppLocalizations;
+    return showCommonDialog<String>(
+      child: InputDialog(
+        title: appLocalizations.verificationCode,
+        value: '',
+        labelText: appLocalizations.verificationCode,
+        keyboardType: TextInputType.number,
+      ),
+    );
+  }
+
   Future<String?> showAgeSecretKeyInput() {
     final appLocalizations = currentAppLocalizations;
     return showCommonDialog<String>(

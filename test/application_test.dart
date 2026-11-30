@@ -65,7 +65,6 @@ void main() {
       HotKeyManager,
       ProxyManager,
       AppStateManager,
-      CoreManager,
       ConnectivityManager,
       WindowHeaderContainer,
     ]);
@@ -77,11 +76,8 @@ void main() {
       LocaleManager,
       ThemeManager,
       AndroidManager,
-      TileManager,
       AppStateManager,
-      CoreManager,
       ConnectivityManager,
-      VpnManager,
     ]);
   });
 
@@ -115,18 +111,6 @@ void main() {
         ),
       ),
     );
-  });
-
-  test('Core is mounted before the connectivity callback can fire', () {
-    for (final isDesktop in [true, false]) {
-      final chain = _chainFrom(_stack(isDesktop: isDesktop));
-
-      expect(
-        chain.indexOf(CoreManager),
-        lessThan(chain.indexOf(ConnectivityManager)),
-        reason: 'connectivity changes read Core-backed state',
-      );
-    }
   });
 
   test('the app content stays the innermost child', () {

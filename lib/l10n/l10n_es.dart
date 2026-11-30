@@ -4335,4 +4335,74 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Las condiciones de un mismo campo se cumplen con una de ellas; las de campos distintos, todas.';
+
+  @override
+  String get accounts => 'Cuentas';
+
+  @override
+  String get addAccount => 'Añadir cuenta';
+
+  @override
+  String get editAccount => 'Editar cuenta';
+
+  @override
+  String get noAccounts => 'No hay cuentas';
+
+  @override
+  String get accountsEmptyDesc =>
+      'Añade una cuenta de aTrust o EasyConnect para conectarte.';
+
+  @override
+  String get accountType => 'Tipo';
+
+  @override
+  String get loginDomain => 'Dominio de acceso';
+
+  @override
+  String get allowUnverifiedCertificates =>
+      'Permitir certificados no verificados';
+
+  @override
+  String get allowUnverifiedCertificatesDesc =>
+      'Actívalo solo para un servidor privado de confianza.';
+
+  @override
+  String get verificationCode => 'Código de verificación';
+
+  @override
+  String get connectFailed => 'Error de conexión';
+
+  @override
+  String get disconnecting => 'Desconectando';
+
+  @override
+  String get connectionError => 'Error de conexión';
+
+  @override
+  String get noAccountSelected => 'No hay cuenta seleccionada';
+
+  @override
+  String get virtualAddress => 'IP virtual';
+
+  @override
+  String get localProxy => 'Proxy local';
+
+  @override
+  String get routedResources => 'Recursos enrutados';
+
+  @override
+  String get splitTunneling => 'Enrutamiento de recursos del servidor';
+
+  @override
+  String get splitTunnelingDesc =>
+      'Los recursos emitidos por el servidor usan la VPN; el resto conecta directamente.';
+
+  @override
+  String get connect => 'Conectar';
+
+  @override
+  String get disconnect => 'Desconectar';
+
+  @override
+  String get switchAccount => 'Cambiar de cuenta';
 }

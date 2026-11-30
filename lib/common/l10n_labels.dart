@@ -10,7 +10,7 @@ extension PageLabelL10n on PageLabel {
     return switch (this) {
       PageLabel.dashboard => appLocalizations.dashboard,
       PageLabel.proxies => appLocalizations.proxies,
-      PageLabel.profiles => appLocalizations.profiles,
+      PageLabel.profiles => appLocalizations.accounts,
       PageLabel.tools => appLocalizations.tools,
       PageLabel.logs => appLocalizations.logs,
       PageLabel.requests => appLocalizations.requests,

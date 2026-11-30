@@ -4285,4 +4285,70 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Условия по одному полю объединяются через «или», по разным полям — через «и».';
+
+  @override
+  String get accounts => '';
+
+  @override
+  String get addAccount => ' ';
+
+  @override
+  String get editAccount => ' ';
+
+  @override
+  String get noAccounts => ' ';
+
+  @override
+  String get accountsEmptyDesc => '  aTrust  EasyConnect  .';
+
+  @override
+  String get accountType => '';
+
+  @override
+  String get loginDomain => ' ';
+
+  @override
+  String get allowUnverifiedCertificates => '  ';
+
+  @override
+  String get allowUnverifiedCertificatesDesc => '     .';
+
+  @override
+  String get verificationCode => ' ';
+
+  @override
+  String get connectFailed => ' ';
+
+  @override
+  String get disconnecting => '';
+
+  @override
+  String get connectionError => ' ';
+
+  @override
+  String get noAccountSelected => '  ';
+
+  @override
+  String get virtualAddress => ' IP';
+
+  @override
+  String get localProxy => ' ';
+
+  @override
+  String get routedResources => ' ';
+
+  @override
+  String get splitTunneling => '  ';
+
+  @override
+  String get splitTunnelingDesc => '     VPN,   .';
+
+  @override
+  String get connect => '';
+
+  @override
+  String get disconnect => '';
+
+  @override
+  String get switchAccount => ' ';
 }

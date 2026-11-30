@@ -36,51 +36,24 @@ void main() {
       if (item.modes.contains(mode)) item.label,
   ];
 
-  test('the desktop sidebar keeps connections right after proxies', () {
-    for (final capturing in [false, true]) {
-      expect(labelsFor(NavigationItemMode.desktop, capturing: capturing), [
+  test('the desktop and mobile bars expose only Sangfor pages', () {
+    for (final mode in [
+      NavigationItemMode.desktop,
+      NavigationItemMode.mobile,
+    ]) {
+      expect(labelsFor(mode), [
         PageLabel.dashboard,
-        PageLabel.proxies,
-        PageLabel.requests,
         PageLabel.profiles,
         PageLabel.tools,
       ]);
     }
-  });
-
-  test('logs open from the tools list alone', () {
-    for (final mode in NavigationItemMode.values) {
-      expect(
-        labelsFor(mode).contains(PageLabel.logs),
-        mode == NavigationItemMode.more,
-        reason: '$mode',
-      );
-    }
-  });
-
-  test('requests leaves the tools list for the mobile bar only while HTTP '
-      'is captured', () {
-    expect(labelsFor(NavigationItemMode.mobile), [
-      PageLabel.dashboard,
-      PageLabel.proxies,
-      PageLabel.profiles,
-      PageLabel.tools,
-    ]);
-    expect(
-      labelsFor(NavigationItemMode.moreFull),
-      contains(PageLabel.requests),
-    );
-
-    expect(labelsFor(NavigationItemMode.mobile, capturing: true), [
-      PageLabel.dashboard,
+    for (final label in [
       PageLabel.proxies,
       PageLabel.requests,
-      PageLabel.profiles,
-      PageLabel.tools,
-    ]);
-    expect(
-      labelsFor(NavigationItemMode.moreFull, capturing: true),
-      isNot(contains(PageLabel.requests)),
-    );
+      PageLabel.resources,
+      PageLabel.logs,
+    ]) {
+      expect(labelsFor(NavigationItemMode.desktop), isNot(contains(label)));
+    }
   });
 }

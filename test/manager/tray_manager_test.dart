@@ -4,6 +4,8 @@ import 'package:fl_clash/common/app_localizations.dart';
 import 'package:fl_clash/manager/locale_manager.dart';
 import 'package:fl_clash/manager/tray_manager.dart';
 import 'package:fl_clash/providers/providers.dart';
+import 'package:fl_clash/sangfor/models.dart';
+import 'package:fl_clash/sangfor/providers.dart';
 import 'package:fl_clash/state.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
@@ -41,7 +43,7 @@ class _ShowingSystemAction extends SystemAction {
     return Tray.instance.show(
       const TraySpec(
         icon: TrayIcon.asset('assets/images/tray/unix/status_1.png'),
-        toolTip: 'FlClash',
+        toolTip: 'Sangfor Connect',
       ),
     );
   }
@@ -109,6 +111,17 @@ void main() {
     await tester.pump();
   }
 
+  void setRuntimePort(int port) {
+    container
+        .read(sangforRuntimeProvider.notifier)
+        .setSnapshot(
+          SangforRuntimeSnapshot(
+            state: SangforWorkState.connected,
+            proxyPort: port,
+          ),
+        );
+  }
+
   Future<void> pumpLocalizedTrayManager(
     WidgetTester tester,
     Locale locale,
@@ -159,9 +172,7 @@ void main() {
     await pumpTrayManager(tester);
     _RecordingSystemAction.updateTrayCount = 0;
 
-    container
-        .read(patchClashConfigProvider.notifier)
-        .update((state) => state.copyWith(mixedPort: state.mixedPort + 1));
+    setRuntimePort(7891);
     await tester.pumpAndSettle();
 
     expect(_RecordingSystemAction.updateTrayCount, 1);
@@ -174,8 +185,8 @@ void main() {
     _RecordingSystemAction.updateTrayCount = 0;
 
     container
-        .read(patchClashConfigProvider.notifier)
-        .update((state) => state.copyWith(mixedPort: state.mixedPort));
+        .read(networkSettingProvider.notifier)
+        .update((state) => state.copyWith(systemProxy: state.systemProxy));
     await tester.pumpAndSettle();
 
     expect(_RecordingSystemAction.updateTrayCount, 0);
@@ -186,9 +197,7 @@ void main() {
   ) async {
     await pumpTrayManager(tester, systemAction: _FailingSystemAction.new);
 
-    container
-        .read(patchClashConfigProvider.notifier)
-        .update((state) => state.copyWith(mixedPort: state.mixedPort + 1));
+    setRuntimePort(7891);
     await tester.pumpAndSettle();
 
     expect(tester.takeException(), isNull);
@@ -206,9 +215,7 @@ void main() {
     Tray.instance.resetForTesting(trayHost);
     await pumpTrayManager(tester, systemAction: _ShowingSystemAction.new);
 
-    container
-        .read(patchClashConfigProvider.notifier)
-        .update((state) => state.copyWith(mixedPort: state.mixedPort + 1));
+    setRuntimePort(7891);
     await tester.pumpAndSettle();
     debugDefaultTargetPlatformOverride = null;
 
@@ -229,9 +236,7 @@ void main() {
     );
 
     for (var i = 0; i < 2; i++) {
-      container
-          .read(patchClashConfigProvider.notifier)
-          .update((state) => state.copyWith(mixedPort: state.mixedPort + 1));
+      setRuntimePort(7891 + i);
       await tester.pump();
     }
     expect(_SlowFirstFailureSystemAction.updateTrayCount, 1);
