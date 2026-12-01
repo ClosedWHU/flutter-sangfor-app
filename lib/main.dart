@@ -36,8 +36,8 @@ void main() {
         await RustLib.init();
         final version = await system.init();
         final container = await bootstrap.init(version);
-        await FlClashHttpOverrides.trustCoreRoots();
-        HttpOverrides.global = FlClashHttpOverrides(container);
+        await SangforHttpOverrides.trustCoreRoots();
+        HttpOverrides.global = SangforHttpOverrides(container);
         request.attach(container.read);
         runApp(
           UncontrolledProviderScope(

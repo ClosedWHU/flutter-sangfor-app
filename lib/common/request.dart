@@ -61,7 +61,7 @@ class Request {
     if (read == null) {
       return 'DIRECT';
     }
-    return FlClashHttpOverrides.findProxyForReader(read, uri);
+    return SangforHttpOverrides.findProxyForReader(read, uri);
   }
 
   Future<Response<T>> _download<T>(String url, ResponseType responseType) {
