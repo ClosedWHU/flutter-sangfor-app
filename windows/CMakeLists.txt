@@ -80,6 +80,29 @@ install(FILES "${FLUTTER_ICU_DATA_FILE}" DESTINATION "${INSTALL_BUNDLE_DATA_DIR}
 install(FILES "${FLUTTER_LIBRARY}" DESTINATION "${INSTALL_BUNDLE_LIB_DIR}"
   COMPONENT Runtime)
 
+set(WINTUN_ROOT "${CMAKE_CURRENT_BINARY_DIR}/wintun")
+if(NOT EXISTS "${WINTUN_ROOT}/bin/amd64/wintun.dll")
+  file(DOWNLOAD "https://www.wintun.net/builds/wintun-0.14.1.zip"
+    "${WINTUN_ROOT}.zip"
+    EXPECTED_HASH SHA256=07c256185d6ee3652e09fa55c0b673e2624b565e02c4b9091c79ca7d2f24ef51
+    TLS_VERIFY ON)
+  execute_process(COMMAND "${CMAKE_COMMAND}" -E tar xf "${WINTUN_ROOT}.zip"
+    WORKING_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}"
+    RESULT_VARIABLE WINTUN_EXTRACT_RESULT)
+  if(NOT WINTUN_EXTRACT_RESULT EQUAL 0)
+    message(FATAL_ERROR "Failed to extract Wintun")
+  endif()
+endif()
+if(FLUTTER_TARGET_PLATFORM STREQUAL "windows-arm64")
+  set(WINTUN_ARCH arm64)
+else()
+  set(WINTUN_ARCH amd64)
+endif()
+install(FILES "${WINTUN_ROOT}/bin/${WINTUN_ARCH}/wintun.dll"
+  DESTINATION "${INSTALL_BUNDLE_LIB_DIR}" COMPONENT Runtime)
+install(FILES "${WINTUN_ROOT}/LICENSE.txt"
+  DESTINATION "${INSTALL_BUNDLE_DATA_DIR}/licenses/wintun" COMPONENT Runtime)
+
 install(FILES "EnableLoopback.exe" DESTINATION "${INSTALL_BUNDLE_LIB_DIR}"
   COMPONENT Runtime)
 

@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:fl_clash/common/common.dart';
 import 'package:fl_clash/enum/enum.dart';
 import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/providers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_sangfor/flutter_sangfor.dart';
@@ -116,6 +117,8 @@ final sangforRuntimeProvider =
     );
 
 class SangforRuntimeController extends Notifier<SangforRuntimeSnapshot> {
+  int _revision = 0;
+
   @override
   SangforRuntimeSnapshot build() => const SangforRuntimeSnapshot();
 
@@ -129,6 +132,10 @@ class SangforRuntimeController extends Notifier<SangforRuntimeSnapshot> {
     SangforCodeProvider? codeProvider,
   }) async {
     if (state.isBusy) return false;
+    if (ref.read(safeModeProvider)) {
+      return false;
+    }
+    final revision = ++_revision;
     state = SangforRuntimeSnapshot(
       state: SangforWorkState.connecting,
       accountId: account.id,
@@ -136,7 +143,20 @@ class SangforRuntimeController extends Notifier<SangforRuntimeSnapshot> {
     try {
       final active = await ref
           .read(sangforServiceProvider)
-          .connect(account, codeProvider: codeProvider ?? _missingCodeProvider);
+          .connect(
+            account,
+            codeProvider: codeProvider ?? _missingCodeProvider,
+            onStopped: (error) {
+              if (revision != _revision) return;
+              state = SangforRuntimeSnapshot(
+                state: error == null
+                    ? SangforWorkState.disconnected
+                    : SangforWorkState.error,
+                error: error?.toString(),
+              );
+            },
+          );
+      if (revision != _revision) return false;
       state = SangforRuntimeSnapshot(
         state: SangforWorkState.connected,
         accountId: account.id,
@@ -146,6 +166,7 @@ class SangforRuntimeController extends Notifier<SangforRuntimeSnapshot> {
       );
       return true;
     } on Object catch (error) {
+      if (revision != _revision) return false;
       state = SangforRuntimeSnapshot(
         state: SangforWorkState.error,
         accountId: account.id,
@@ -157,9 +178,18 @@ class SangforRuntimeController extends Notifier<SangforRuntimeSnapshot> {
 
   Future<void> disconnect() async {
     if (state.state == SangforWorkState.disconnected) return;
+    ++_revision;
     state = state.copyWith(state: SangforWorkState.disconnecting, error: null);
-    await ref.read(sangforServiceProvider).disconnect();
-    state = const SangforRuntimeSnapshot();
+    try {
+      await ref.read(sangforServiceProvider).disconnect();
+      state = const SangforRuntimeSnapshot();
+    } on Object catch (error) {
+      state = SangforRuntimeSnapshot(
+        state: SangforWorkState.error,
+        error: error.toString(),
+      );
+      rethrow;
+    }
   }
 
   static Future<String> _missingCodeProvider() => throw const SangforException(

@@ -32,7 +32,7 @@ Map<String, String> _trimmedPathEnvironment(BuildInput input) {
 }
 
 // rquickjs runs bindgen on Android, which must load the NDK's libclang; Linux
-// NDKs before r26 keep it under lib64, later ones and every macOS NDK under lib.
+// NDKs before r26 keep it under lib64, later ones under lib, and Windows under bin.
 Map<String, String> _bindgenEnvironment(BuildInput input) {
   if (!input.config.buildCodeAssets ||
       input.config.code.targetOS != OS.android) {
@@ -43,16 +43,30 @@ Map<String, String> _bindgenEnvironment(BuildInput input) {
     return const {};
   }
   final llvmRoot = File.fromUri(compiler).parent.parent;
-  for (final name in const ['lib', 'lib64']) {
+  final target = rustTargetTriple(input.config.code);
+  final clangTarget = target == 'armv7-linux-androideabi'
+      ? 'armv7a-linux-androideabi'
+      : target;
+  final sysrootTarget = target == 'armv7-linux-androideabi'
+      ? 'arm-linux-androideabi'
+      : target;
+  final sysroot = '${llvmRoot.path}/sysroot'.replaceAll(r'\', '/');
+  for (final name in const ['lib', 'lib64', 'bin']) {
     final directory = Directory(
       '${llvmRoot.path}${Platform.pathSeparator}$name',
     );
     if (directory.existsSync() && directory.listSync().any(_isLibclang)) {
-      return {'LIBCLANG_PATH': directory.path};
+      return {
+        'LIBCLANG_PATH': directory.path,
+        // Match native_toolchain_rust's API 35 compiler selection.
+        'BINDGEN_EXTRA_CLANG_ARGS_${target.replaceAll('-', '_')}':
+            '--target=${clangTarget}35 --sysroot="$sysroot" '
+            '-I"$sysroot/usr/include/$sysrootTarget"',
+      };
     }
   }
   throw StateError(
-    'No libclang under ${llvmRoot.path} (lib or lib64); the NDK Flutter '
+    'No libclang under ${llvmRoot.path} (lib, lib64 or bin); the NDK Flutter '
     'passed cannot run bindgen for rquickjs',
   );
 }

@@ -26,6 +26,7 @@ A multi-platform aTrust and EasyConnect client with the polished interface of Fl
   other traffic connects directly. This keeps the campus or enterprise gateway limited to the resources it authorizes.
 - **One local proxy endpoint**: the app listens on loopback and accepts both HTTP and SOCKS5 clients, then applies the
   server resource list before choosing the tunnel or a direct connection.
+- **System VPN**: Android VpnService and desktop TUN adapters carry server resource traffic, including aTrust TCP-only resources.
 - **The FlClash interface**: Material You color, light and dark themes, continuous corners, adaptive desktop and mobile
   layouts, sheets, tray integration and backup/restore.
 - **Password and verification-code sign-in flows**, including the secondary authentication prompts exposed by the
@@ -40,7 +41,8 @@ app is not a general-purpose Clash client.
 2. Enter the HTTPS gateway address, username and password. aTrust also requires its login domain.
 3. Select the account and connect from the dashboard.
 4. If the server asks for SMS, TOTP or RADIUS verification, enter the code in the prompt.
-5. On desktop, leave system proxy enabled to route applications through the local mixed HTTP/SOCKS listener automatically.
+5. On Android, approve the system VPN permission. On desktop, run with administrator/root privileges to create the tunnel.
+   Linux requires `ip` and systemd-resolved (`resolvectl`) for DNS configuration. Windows bundles the official signed Wintun driver.
 
 EasyConnect deployments often use private certificates. Certificate validation remains on unless
 **Allow unverified certificates** is enabled for that account; enable it only for a gateway you trust.
@@ -63,9 +65,10 @@ Packages land in `dist/`. Native helper libraries inherited from FlClash are com
 ## Status
 
 The Sangfor protocol implementation is independent and experimental. Behavior can differ between gateway versions,
-authentication policies and resource-list configurations. Desktop routing currently uses the local system proxy; the
-mobile VPN-service integration inherited as a possibility from flutter_sangfor is not wired into this shell yet. Test it
-against an authorized server before relying on it.
+authentication policies and resource-list configurations. System routes currently support IPv4 addresses, CIDRs,
+ranges and concrete hostnames resolved before tunnel setup. Wildcard resources are rejected. iOS and HarmonyOS do not
+have application runners in this repository; the dependency adapters alone do not provide app support. Test against an
+authorized server before relying on it. Desktop privilege prompts and background service installation are not automated.
 
 ## Acknowledgements
 

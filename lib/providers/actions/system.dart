@@ -57,6 +57,7 @@ class SystemAction extends _$SystemAction {
     await Future.wait([
       ?saveOperation,
       bootGuard.markClosed(),
+      ref.read(sangforServiceProvider).disconnect(),
       ?systemProxyQueue?.close(),
     ]);
   }
