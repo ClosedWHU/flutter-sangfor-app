@@ -303,10 +303,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get sendFromPhonePermissionDenied =>
-      'スマートフォンからリンクを受け取るには、FlClash がローカルネットワークにアクセスするための「付近のデバイス」権限が必要です。アプリの設定でオンにしてください。';
+      'スマートフォンからリンクを受け取るには、Sangfor Connect がローカルネットワークにアクセスするための「付近のデバイス」権限が必要です。アプリの設定でオンにしてください。';
 
   @override
-  String get sendFromPhonePageTitle => 'FlClash にリンクを送信';
+  String get sendFromPhonePageTitle => 'Sangfor Connect にリンクを送信';
 
   @override
   String get sendFromPhonePageHint => 'サブスクリプションリンクまたはプロキシ共有リンク';
@@ -321,7 +321,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get sendFromPhoneConfirmTitle => 'スマートフォンから届いたリンクをインポートしますか？';
 
   @override
-  String get shareQrcodeTip => '別のデバイスの FlClash でスキャンすると、このプロファイルをインポートできます。';
+  String get shareQrcodeTip =>
+      '別のデバイスの Sangfor Connect でスキャンすると、このプロファイルをインポートできます。';
 
   @override
   String get qrcodeTooLongTip => 'このリンクは長すぎて QR コードにできません。「リンクをコピー」を使ってください。';
@@ -402,8 +403,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tabAnimation => 'タブアニメーション';
 
   @override
-  String get desc =>
-      'ClashMetaベースのマルチプラットフォーム対応プロキシクライアント。シンプルで使いやすく、オープンソースで広告もありません。';
+  String get desc => 'オープンソースのマルチプラットフォーム aTrust / EasyConnect クライアント。';
 
   @override
   String get startVpn => 'VPNを起動しています…';
@@ -1148,39 +1148,39 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get disclaimerDesc =>
-      'FlClash（以下「本ソフトウェア」）を使用する前に、本声明をよくお読みのうえ十分に理解してください。「同意する」をタップすると、以下の内容を読み理解したことになります。続行しない場合は「終了」をタップしてください。';
+      'Sangfor Connect（以下「本ソフトウェア」）を使用する前に、本声明をお読みください。「同意する」を選択すると続行し、「終了」を選択するとアプリを終了します。';
 
   @override
   String get disclaimerSoftwareTitle => 'ソフトウェアの性質';
 
   @override
   String get disclaimerSoftwareContent =>
-      '本ソフトウェアは Clash.Meta（mihomo）コアをベースとしたオープンソースのネットワークプロキシクライアントであり、設定管理、ルールによる振り分け、トラフィック転送などのローカルツール機能のみを提供します。';
+      'Sangfor Connect はオープンソースの aTrust / EasyConnect クライアントです。ゲートウェイアカウントを管理し、ゲートウェイが許可したリソースへの通信を転送します。';
 
   @override
   String get disclaimerNoServiceStatement =>
-      '本ソフトウェア自体は、プロキシサーバー、ノード、サブスクリプション、ネットワーク接続サービスを一切提供しておらず、それらのサービス提供者と提携、代理、保証の関係はありません。';
+      '所属組織から提供されたゲートウェイアドレスと、アクセス権のあるアカウントが必要です。本ソフトウェアはゲートウェイサービスやリソースへのアクセス権を提供しません。';
 
   @override
   String get disclaimerUsageTitle => '使用について';
 
   @override
   String get disclaimerUsageContent =>
-      '有料配布、抱き合わせ販売、商用サービスの一部としての利用など、本ソフトウェアを用いて誰かが行う商業活動は本ソフトウェアの開発者とは無関係であり、開発者はそれを推奨、支援、保証しません。\n\nお住まいの国または地域の法令はご自身で遵守してください。本ソフトウェアの違法な使用により生じた結果はご自身の責任となります。';
+      '本ソフトウェアは、アクセスを許可されたゲートウェイとアカウントでのみ使用してください。適用される法令および所属組織のネットワーク利用規定を遵守してください。';
 
   @override
   String get disclaimerResponsibilityTitle => '利用者の責任';
 
   @override
   String get disclaimerResponsibilityContent =>
-      'お住まいの国または地域で本ソフトウェアの使用が合法であることはご自身で確認する必要があり、本ソフトウェアを使用したすべての行為とその結果について、ご自身が単独で法的責任を負います。\n\nインポートするサブスクリプション、ノード、設定はご自身の判断で選択したものです。その出所の適法性、内容の安全性、サービスの安定性については、利用者と各提供者の間で解決してください。';
+      'アクセス権のあるゲートウェイとアカウントのみを使用し、適用される法律および所属組織のネットワーク利用規則を遵守してください。アカウント情報を適切に管理し、本ソフトウェアを責任を持って使用してください。';
 
   @override
   String get disclaimerThirdPartyTitle => 'サードパーティのコンテンツ';
 
   @override
   String get disclaimerThirdPartyContent =>
-      'サブスクリプションリンク、設定ファイル、ルールセット、スクリプト、外部リソース、外部リンクはすべて第三者が提供するものであり、開発者はその適法性、正確性、安全性、可用性を審査または保証することはできず、また行いません。\n\nサードパーティのコンテンツの使用に起因する情報漏えい、財産上の損失、アカウント停止その他の損失は、利用者と第三者の間で解決するものとし、開発者は一切責任を負いません。';
+      'ゲートウェイ認証、リソース権限、サービスの可用性はゲートウェイ管理者が管理します。アカウントやアクセスの問題は管理者にお問い合わせください。Sangfor Connect は独立したプロジェクトであり、深信服の公式クライアントではありません。';
 
   @override
   String get disclaimerWarrantyTitle => '無保証';
@@ -1201,7 +1201,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get disclaimerPrivacyContent =>
-      '本ソフトウェアは、サブスクリプション URL、ノード情報、設定内容、閲覧したウェブサイト、接続記録、通信内容、ログを収集またはアップロードしません。これらのデータは端末内にのみ保存され、開発者がアクセスすることはできません。\n\n本ソフトウェアが外部ネットワークにアクセスするのは、プロファイル更新時に指定されたサブスクリプション URL へアクセスする場合や、アップデート確認時に GitHub へアクセスする場合など、該当する機能を使用したときのみです。\n\n本ソフトウェアには、どのプラットフォームでも統計やクラッシュレポートのサービスは一切組み込まれていません。';
+      '接続時、認証情報は設定したゲートウェイに送信されます。許可されたリソースへの通信はゲートウェイ経由で転送され、その他の通信は直接接続します。エクスポートしたバックアップやログにはアカウントまたはネットワーク情報が含まれる場合があります。\n\n更新確認時に GitHub に接続します。';
 
   @override
   String get disclaimerLicenseTitle => 'オープンソースライセンス';
@@ -1223,29 +1223,6 @@ class AppLocalizationsJa extends AppLocalizations {
   @override
   String get disclaimerAcceptContent =>
       '本声明は本ソフトウェアの性質、リスク、責任を説明するものであり、GPL-3.0 に加わる追加条項ではなく、同ライセンスがあなたに与える実行、複製、改変、配布などのいかなる権利も制限しません。両者が異なる場合は GPL-3.0 が優先します。';
-
-  @override
-  String get disclaimerRestateTitle => '声明の復唱';
-
-  @override
-  String get disclaimerRestateTip =>
-      '内容を理解したことを確認するため、以下の声明を下の入力欄に正確に入力してください：';
-
-  @override
-  String get disclaimerRestateHint => '上記の声明を入力';
-
-  @override
-  String get disclaimerRestateMismatch => '声明の内容と一致しません';
-
-  @override
-  String get disclaimerAcknowledgeTitle => '声明の確認';
-
-  @override
-  String get disclaimerAcknowledgeTip =>
-      '内容を理解したことを確認するため、以下の声明を読み、下のチェックボックスをオンにしてください：';
-
-  @override
-  String get disclaimerAcknowledgeLabel => 'この声明を読み、理解しました';
 
   @override
   String get agree => '同意する';
@@ -2070,7 +2047,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get helperCorruptTip =>
-      'Helper サービスが利用できないため、TUN モードを有効にできません。FlClash を再インストールしてください。';
+      'Helper サービスが利用できないため、TUN モードを有効にできません。Sangfor Connect を再インストールしてください。';
 
   @override
   String get tunAuthorizationFailed => 'TUN の権限を取得できなかったため、オフにしました。';
@@ -2080,12 +2057,12 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String coreBlockedByPolicyTip(Object code) {
-    return 'Windows が FlClashCore.exe の実行を拒否しました（エラー $code）。スマート アプリ コントロールや AppLocker などのアプリ制御ポリシーは未署名のプログラムをブロックします。ポリシーで FlClash を許可するか、ポリシーを無効にしてから再試行してください。';
+    return 'Windows が FlClashCore.exe の実行を拒否しました（エラー $code）。スマート アプリ コントロールや AppLocker などのアプリ制御ポリシーは未署名のプログラムをブロックします。ポリシーで Sangfor Connect を許可するか、ポリシーを無効にしてから再試行してください。';
   }
 
   @override
   String get coreBlockedBySmartAppControlTip =>
-      'Windows のスマート アプリ コントロールが、署名されていない FlClashCore.exe をブロックしました。Windows セキュリティ → アプリとブラウザーの制御 → スマート アプリ コントロールの設定で「オフ」を選び、FlClash を再起動してください。一度オフにすると、Windows を再インストールしない限り再度オンにはできません。';
+      'Windows のスマート アプリ コントロールが、署名されていない FlClashCore.exe をブロックしました。Windows セキュリティ → アプリとブラウザーの制御 → スマート アプリ コントロールの設定で「オフ」を選び、Sangfor Connect を再起動してください。一度オフにすると、Windows を再インストールしない限り再度オンにはできません。';
 
   @override
   String get hideFromList => 'リストから隠す';
@@ -2894,7 +2871,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get initFailedTip =>
-      'FlClash の起動中にエラーが発生したため、続行できません。詳細をコピーして問題を報告できます。繰り返し発生する場合は、データを消去すると起動できるようになることがあります。';
+      'Sangfor Connect の起動中にエラーが発生したため、続行できません。詳細をコピーして問題を報告できます。繰り返し発生する場合は、データを消去すると起動できるようになることがあります。';
 
   @override
   String get errorDetails => 'エラーの詳細';
@@ -3468,7 +3445,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get mitmEnableTip =>
-      'オンにすると、FlClash は復号するホストに送られるすべての内容（Cookie やパスワードを含む）を読み取れます。書き換えが必要なホストに限ってオンにしてください。';
+      'オンにすると、Sangfor Connect は復号するホストに送られるすべての内容（Cookie やパスワードを含む）を読み取れます。書き換えが必要なホストに限ってオンにしてください。';
 
   @override
   String get generateCertificate => '証明書を生成';
@@ -3478,7 +3455,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get regenerateCertificateTip =>
-      '新しい証明書が現在の証明書を置き換えます。FlClash は可能な場合、現在の証明書をこのデバイスの信頼されたルートから削除します。現在の証明書を信頼している他のデバイスには、新しい証明書をインストールする必要があります。';
+      '新しい証明書が現在の証明書を置き換えます。Sangfor Connect は可能な場合、現在の証明書をこのデバイスの信頼されたルートから削除します。現在の証明書を信頼している他のデバイスには、新しい証明書をインストールする必要があります。';
 
   @override
   String get exportCertificate => '証明書をエクスポート';
@@ -3587,7 +3564,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String mitmOldSystemCertificateLeftTip(Object name) {
-    return '古い証明書 $name はシステムの信頼された証明書に残っています。root マネージャーで FlClash に root を許可してから再生成するか、そこで「FlClash MITM CA」モジュールを削除して再起動してください。';
+    return '古い証明書 $name はシステムの信頼された証明書に残っています。root マネージャーで Sangfor Connect に root を許可してから再生成するか、そこで「FlClash MITM CA」モジュールを削除して再起動してください。';
   }
 
   @override
@@ -3612,14 +3589,14 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get mitmRemoveSystemCertificateTip =>
-      'この証明書は root モジュール「FlClash MITM CA」によってシステムに追加されています。root マネージャーで FlClash に root を許可してからもう一度試すか、そこでモジュールを削除して再起動してください。';
+      'この証明書は root モジュール「FlClash MITM CA」によってシステムに追加されています。root マネージャーで Sangfor Connect に root を許可してからもう一度試すか、そこでモジュールを削除して再起動してください。';
 
   @override
   String get mitmDecryptHost => 'このホストを復号';
 
   @override
   String mitmDecryptHostTip(Object host) {
-    return '$host をホスト名リストに追加しますか？FlClash は Cookie やパスワードを含め、このホストに送られる内容を読み取れるようになります。';
+    return '$host をホスト名リストに追加しますか？Sangfor Connect は Cookie やパスワードを含め、このホストに送られる内容を読み取れるようになります。';
   }
 
   @override
@@ -3764,22 +3741,24 @@ class AppLocalizationsJa extends AppLocalizations {
   String get mitmSkipFinalRule => 'モジュールのルールは先頭に入るため、最終ルールは以降のすべてのルールを隠してしまいます';
 
   @override
-  String get mitmSkipDeviceRule => 'このルールには FlClash が読み取れないデバイスやネットワークの情報が必要です';
+  String get mitmSkipDeviceRule =>
+      'このルールには Sangfor Connect が読み取れないデバイスやネットワークの情報が必要です';
 
   @override
   String get mitmSkipRequirement => 'この行の使用条件をこのデバイスは満たしていません';
 
   @override
-  String get mitmSkipManagedCa => 'CA 証明書は FlClash が管理しており、モジュールからは変更できません';
+  String get mitmSkipManagedCa =>
+      'CA 証明書は Sangfor Connect が管理しており、モジュールからは変更できません';
 
   @override
   String get mitmSkipProxies => 'モジュールはプロキシやプロキシグループを変更できません';
 
   @override
-  String get mitmSkipAppOnly => '元のアプリ固有の機能で、FlClash には対応するものがありません';
+  String get mitmSkipAppOnly => '元のアプリ固有の機能で、Sangfor Connect には対応するものがありません';
 
   @override
-  String get mitmSkipReflect => 'FlClash はパケットを送信元へ折り返せません';
+  String get mitmSkipReflect => 'Sangfor Connect はパケットを送信元へ折り返せません';
 
   @override
   String get mitmSkipConditional => '条件付きの書き換えには対応していません';
@@ -3931,7 +3910,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get updateNotVerified => 'ダウンロードした更新を検証できませんでした。';
 
   @override
-  String get updateRestartTip => '更新をインストールするため FlClash を終了し、完了後に再び起動します。';
+  String get updateRestartTip =>
+      '更新をインストールするため Sangfor Connect を終了し、完了後に再び起動します。';
 
   @override
   String get updateDownloadFailed => '更新をダウンロードできませんでした。';

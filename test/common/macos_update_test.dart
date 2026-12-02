@@ -51,7 +51,7 @@ void main() {
       bundle = await makeApp(p.join(temp.path, 'FlClash RS.app'), 'old');
       directory = p.join(temp.path, 'update');
       await Directory(directory).create();
-      dmg = p.join(directory, 'FlClash-1.0.0-macos-arm64.dmg');
+      dmg = p.join(directory, 'Sangfor-1.0.0-macos-arm64.dmg');
       await File(dmg).writeAsString('dmg');
       calls = [];
       bundleIds = {bundle: 'com.follow.clash.rs'};
@@ -136,7 +136,10 @@ void main() {
 
   group('writability', () {
     test('a bundle this user owns can be replaced and written', () async {
-      final bundle = await makeApp(p.join(temp.path, 'FlClash.app'), 'old');
+      final bundle = await makeApp(
+        p.join(temp.path, 'Sangfor Connect.app'),
+        'old',
+      );
       final update = MacosAppUpdate(bundle);
 
       expect(update.canReplace, isTrue);
@@ -148,7 +151,10 @@ void main() {
       'a bundle in a folder this user cannot write cannot be replaced',
       () async {
         final folder = p.join(temp.path, 'Applications');
-        final bundle = await makeApp(p.join(folder, 'FlClash.app'), 'old');
+        final bundle = await makeApp(
+          p.join(folder, 'Sangfor Connect.app'),
+          'old',
+        );
         await Process.run('chmod', ['555', folder]);
 
         expect(MacosAppUpdate(bundle).canReplace, isFalse);
@@ -167,11 +173,11 @@ void main() {
 
   test('a second install while one is under way starts nothing', () async {
     final bundle = await makeApp(
-      p.join(temp.path, 'Apps', 'FlClash.app'),
+      p.join(temp.path, 'Apps', 'Sangfor Connect.app'),
       'old',
     );
     final staged = await makeApp(
-      p.join(temp.path, 'update', 'FlClash.app'),
+      p.join(temp.path, 'update', 'Sangfor Connect.app'),
       'new',
     );
     final opened = p.join(temp.path, 'opened');

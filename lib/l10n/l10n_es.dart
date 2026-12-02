@@ -309,10 +309,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get sendFromPhonePermissionDenied =>
-      'Para recibir un enlace desde el teléfono, FlClash necesita el permiso Dispositivos cercanos, que le da acceso a la red local. Actívalo en los ajustes de la aplicación.';
+      'Para recibir un enlace desde el teléfono, Sangfor Connect necesita el permiso Dispositivos cercanos, que le da acceso a la red local. Actívalo en los ajustes de la aplicación.';
 
   @override
-  String get sendFromPhonePageTitle => 'Enviar un enlace a FlClash';
+  String get sendFromPhonePageTitle => 'Enviar un enlace a Sangfor Connect';
 
   @override
   String get sendFromPhonePageHint =>
@@ -331,7 +331,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get shareQrcodeTip =>
-      'Escanea con FlClash en otro dispositivo para importar este perfil.';
+      'Escanea con Sangfor Connect en otro dispositivo para importar este perfil.';
 
   @override
   String get qrcodeTooLongTip =>
@@ -423,7 +423,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get desc =>
-      'Un cliente proxy multiplataforma basado en ClashMeta, sencillo de usar, de código abierto y sin anuncios.';
+      'Cliente multiplataforma de código abierto para aTrust y EasyConnect.';
 
   @override
   String get startVpn => 'Iniciando VPN…';
@@ -1196,39 +1196,39 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get disclaimerDesc =>
-      'Antes de usar FlClash («el Software»), lee atentamente esta declaración y asegúrate de entenderla. Tocar «Aceptar» significa que has leído y entendido lo que sigue. Si no quieres continuar, toca «Salir».';
+      'Antes de usar Sangfor Connect («el Software»), lee esta declaración. Selecciona «Aceptar» para continuar o «Salir» para cerrar la aplicación.';
 
   @override
   String get disclaimerSoftwareTitle => 'Naturaleza del software';
 
   @override
   String get disclaimerSoftwareContent =>
-      'El Software es un cliente proxy de red de código abierto basado en el núcleo Clash.Meta (mihomo). Solo ofrece herramientas locales como la gestión de configuración, el enrutamiento basado en reglas y el reenvío de tráfico.';
+      'Sangfor Connect es un cliente de código abierto para aTrust y EasyConnect. Gestiona cuentas de acceso y encamina el tráfico hacia los recursos autorizados por la puerta de enlace.';
 
   @override
   String get disclaimerNoServiceStatement =>
-      'El Software en sí no proporciona ningún servidor proxy, nodo, suscripción ni servicio de acceso a la red, y no mantiene ninguna relación de asociación, representación ni garantía con ningún proveedor de dichos servicios.';
+      'Necesitas una dirección de puerta de enlace y una cuenta autorizada por tu organización. El Software no ofrece servicios de puerta de enlace ni concede acceso a recursos.';
 
   @override
   String get disclaimerUsageTitle => 'Sobre el uso';
 
   @override
   String get disclaimerUsageContent =>
-      'Cualquier actividad comercial que alguien realice con el Software, incluida la distribución de pago, la venta en paquete o su uso como parte de un servicio comercial, no tiene relación con los desarrolladores del Software, que no la respaldan, apoyan ni garantizan.\n\nEres responsable de cumplir las leyes del país o región donde te encuentres y asumes las consecuencias de cualquier uso ilegal del Software.';
+      'Usa el Software solo con puertas de enlace y cuentas a las que tengas autorización para acceder. Cumple las leyes aplicables y las políticas de red de tu organización.';
 
   @override
   String get disclaimerResponsibilityTitle => 'Tu responsabilidad';
 
   @override
   String get disclaimerResponsibilityContent =>
-      'Eres responsable de asegurarte de que el uso del Software sea legal donde vives, y asumes tú solo la responsabilidad legal de todo lo que hagas con él y de sus consecuencias.\n\nLas suscripciones, los nodos y las configuraciones que importas son decisión tuya. Que su origen sea legal, su contenido seguro y su servicio fiable es un asunto entre tú y sus proveedores.';
+      'Usa solo puertas de enlace y cuentas a las que tengas autorización, y cumple las leyes aplicables y las políticas de red de tu organización. Protege tus credenciales y usa el Software de forma responsable.';
 
   @override
   String get disclaimerThirdPartyTitle => 'Contenido de terceros';
 
   @override
   String get disclaimerThirdPartyContent =>
-      'Los enlaces de suscripción, los archivos de configuración, los conjuntos de reglas, los scripts, los recursos externos y los enlaces externos los proporcionan terceros. Los desarrolladores no pueden revisar ni garantizar, ni lo hacen, su legalidad, exactitud, seguridad o disponibilidad.\n\nCualquier fuga de datos, pérdida económica, bloqueo de cuenta u otra pérdida causada por contenido de terceros debe resolverse entre tú y el tercero; los desarrolladores no asumen ninguna responsabilidad por ello.';
+      'El administrador de la puerta de enlace controla la autenticación, los permisos de acceso y la disponibilidad del servicio. Contacta con esa persona si tienes problemas con la cuenta o el acceso. Sangfor Connect es un proyecto independiente, no un cliente oficial de Sangfor.';
 
   @override
   String get disclaimerWarrantyTitle => 'Sin garantía';
@@ -1249,7 +1249,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get disclaimerPrivacyContent =>
-      'El Software no recopila ni sube tus URL de suscripción, los detalles de los nodos, el contenido de las configuraciones, los sitios web visitados, los registros de conexión, el contenido del tráfico ni los registros. Estos datos permanecen en tu dispositivo y los desarrolladores no tienen acceso a ellos.\n\nEl Software solo accede a la red cuando usas una función que lo necesita, como obtener la URL de suscripción que indicaste al actualizar un perfil o conectarse a GitHub al buscar actualizaciones.\n\nEl Software no incluye ningún servicio de analítica ni de informes de fallos en ninguna plataforma.';
+      'Al conectarte, los datos de autenticación se envían a la puerta de enlace que configures. El tráfico hacia recursos autorizados pasa por esa puerta de enlace; el resto se conecta directamente. Las copias de seguridad y los registros exportados pueden contener información de la cuenta o la red.\n\nLa búsqueda de actualizaciones contacta con GitHub.';
 
   @override
   String get disclaimerLicenseTitle => 'Licencia de código abierto';
@@ -1272,30 +1272,6 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get disclaimerAcceptContent =>
       'Esta declaración explica la naturaleza, los riesgos y las responsabilidades del uso del Software. No es un término adicional a la GPL-3.0 ni limita ninguno de los derechos que esa licencia te otorga, incluidos los de ejecutar, copiar, modificar y distribuir el Software. Si ambas difieren, prevalece la GPL-3.0.';
-
-  @override
-  String get disclaimerRestateTitle => 'Repite la declaración';
-
-  @override
-  String get disclaimerRestateTip =>
-      'Para confirmar que lo entiendes, escribe la siguiente declaración completa en el campo de abajo:';
-
-  @override
-  String get disclaimerRestateHint => 'Escribe la declaración anterior';
-
-  @override
-  String get disclaimerRestateMismatch => 'No coincide con la declaración';
-
-  @override
-  String get disclaimerAcknowledgeTitle => 'Confirma la declaración';
-
-  @override
-  String get disclaimerAcknowledgeTip =>
-      'Para confirmar que lo entiendes, lee la siguiente declaración y marca la casilla de abajo:';
-
-  @override
-  String get disclaimerAcknowledgeLabel =>
-      'He leído y entiendo esta declaración';
 
   @override
   String get agree => 'Aceptar';
@@ -2193,7 +2169,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get helperCorruptTip =>
-      'El servicio auxiliar (Helper) no está disponible; no se puede activar el modo TUN. Reinstala FlClash para restaurarlo.';
+      'El servicio auxiliar (Helper) no está disponible; no se puede activar el modo TUN. Reinstala Sangfor Connect para restaurarlo.';
 
   @override
   String get tunAuthorizationFailed =>
@@ -2204,12 +2180,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String coreBlockedByPolicyTip(Object code) {
-    return 'Windows se negó a ejecutar FlClashCore.exe (error $code). Una directiva de control de aplicaciones, como Smart App Control o AppLocker, bloquea los programas sin firmar; permite FlClash en esa directiva o desactívala e inténtalo de nuevo.';
+    return 'Windows se negó a ejecutar FlClashCore.exe (error $code). Una directiva de control de aplicaciones, como Smart App Control o AppLocker, bloquea los programas sin firmar; permite Sangfor Connect en esa directiva o desactívala e inténtalo de nuevo.';
   }
 
   @override
   String get coreBlockedBySmartAppControlTip =>
-      'Smart App Control de Windows bloqueó FlClashCore.exe porque no está firmado. Abre Seguridad de Windows → Control de aplicaciones y navegador → Configuración de Smart App Control, elige Desactivado y vuelve a iniciar FlClash. Smart App Control no se puede volver a activar sin reinstalar Windows.';
+      'Smart App Control de Windows bloqueó FlClashCore.exe porque no está firmado. Abre Seguridad de Windows → Control de aplicaciones y navegador → Configuración de Smart App Control, elige Desactivado y vuelve a iniciar Sangfor Connect. Smart App Control no se puede volver a activar sin reinstalar Windows.';
 
   @override
   String get hideFromList => 'Ocultar de la lista';
@@ -3057,7 +3033,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get initFailedTip =>
-      'FlClash encontró un error al iniciarse y no puede continuar. Copia los detalles para informar del problema. Si sigue ocurriendo, borrar los datos suele permitir que la app vuelva a iniciarse.';
+      'Sangfor Connect encontró un error al iniciarse y no puede continuar. Copia los detalles para informar del problema. Si sigue ocurriendo, borrar los datos suele permitir que la app vuelva a iniciarse.';
 
   @override
   String get errorDetails => 'Detalles del error';
@@ -3688,7 +3664,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get mitmEnableTip =>
-      'FlClash podrá leer todo lo que se envíe a los hosts descifrados, incluidas cookies y contraseñas. Actívalo solo para los hosts que quieras reescribir.';
+      'Sangfor Connect podrá leer todo lo que se envíe a los hosts descifrados, incluidas cookies y contraseñas. Actívalo solo para los hosts que quieras reescribir.';
 
   @override
   String get generateCertificate => 'Generar certificado';
@@ -3698,7 +3674,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get regenerateCertificateTip =>
-      'El nuevo certificado sustituye al actual, que FlClash quita de las raíces de confianza de este dispositivo cuando puede. Cada otro dispositivo que confía en el actual tiene que instalar el nuevo.';
+      'El nuevo certificado sustituye al actual, que Sangfor Connect quita de las raíces de confianza de este dispositivo cuando puede. Cada otro dispositivo que confía en el actual tiene que instalar el nuevo.';
 
   @override
   String get exportCertificate => 'Exportar certificado';
@@ -3813,7 +3789,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String mitmOldSystemCertificateLeftTip(Object name) {
-    return 'El certificado antiguo, $name, sigue entre los certificados de confianza del sistema. Permite el acceso root a FlClash en tu gestor de root y vuelve a generarlo, o elimina allí el módulo «FlClash MITM CA» y reinicia.';
+    return 'El certificado antiguo, $name, sigue entre los certificados de confianza del sistema. Permite el acceso root a Sangfor Connect en tu gestor de root y vuelve a generarlo, o elimina allí el módulo «FlClash MITM CA» y reinicia.';
   }
 
   @override
@@ -3839,14 +3815,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get mitmRemoveSystemCertificateTip =>
-      'El módulo root «FlClash MITM CA» añadió el certificado al sistema. Permite el acceso root a FlClash en tu gestor de root y vuelve a intentarlo, o elimina allí el módulo y reinicia.';
+      'El módulo root «FlClash MITM CA» añadió el certificado al sistema. Permite el acceso root a Sangfor Connect en tu gestor de root y vuelve a intentarlo, o elimina allí el módulo y reinicia.';
 
   @override
   String get mitmDecryptHost => 'Descifrar este host';
 
   @override
   String mitmDecryptHostTip(Object host) {
-    return '¿Añadir $host a la lista de nombres de host? FlClash podrá leer lo que se le envíe, incluidas cookies y contraseñas.';
+    return '¿Añadir $host a la lista de nombres de host? Sangfor Connect podrá leer lo que se le envíe, incluidas cookies y contraseñas.';
   }
 
   @override
@@ -3995,7 +3971,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get mitmSkipDeviceRule =>
-      'Esta regla necesita datos del dispositivo o de la red que FlClash no puede leer';
+      'Esta regla necesita datos del dispositivo o de la red que Sangfor Connect no puede leer';
 
   @override
   String get mitmSkipRequirement =>
@@ -4003,7 +3979,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get mitmSkipManagedCa =>
-      'FlClash gestiona el certificado de la CA; un módulo no puede cambiarlo';
+      'Sangfor Connect gestiona el certificado de la CA; un módulo no puede cambiarlo';
 
   @override
   String get mitmSkipProxies =>
@@ -4011,11 +3987,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get mitmSkipAppOnly =>
-      'Es una función propia de la app original que FlClash no tiene';
+      'Es una función propia de la app original que Sangfor Connect no tiene';
 
   @override
   String get mitmSkipReflect =>
-      'FlClash no puede devolver los paquetes a su remitente';
+      'Sangfor Connect no puede devolver los paquetes a su remitente';
 
   @override
   String get mitmSkipConditional =>
@@ -4177,7 +4153,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get updateRestartTip =>
-      'FlClash se cerrará para instalar la actualización y se volverá a abrir al terminar.';
+      'Sangfor Connect se cerrará para instalar la actualización y se volverá a abrir al terminar.';
 
   @override
   String get updateDownloadFailed => 'No se pudo descargar la actualización.';

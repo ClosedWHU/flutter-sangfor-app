@@ -55,8 +55,7 @@ begin
   end;
 end;
 
-// FlClash and FlClash rs ship processes of the same names, so a name alone
-// would also end the other installation's.
+  // Match the executable path so another installation is not stopped.
 procedure KillProcesses;
 var
   AppDir: String;
@@ -65,7 +64,7 @@ begin
   AppDir := AddBackslash(ExpandConstant('{app}'));
   StringChangeEx(AppDir, '''', '''''', True);
   Exec('powershell.exe',
-    '-NoProfile -NonInteractive -Command "Get-Process -Name FlClash,FlClashCore,FlClashHelperService -ErrorAction SilentlyContinue | ' +
+    '-NoProfile -NonInteractive -Command "Get-Process -Name SangforConnect,FlClash,FlClashCore,FlClashHelperService -ErrorAction SilentlyContinue | ' +
     'Where-Object { $_.Path -and $_.Path.StartsWith(''' + AppDir + ''', [StringComparison]::OrdinalIgnoreCase) } | Stop-Process -Force"',
     '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
 end;

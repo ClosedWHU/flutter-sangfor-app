@@ -9,13 +9,17 @@ const icoOutputDir = 'assets/images/tray/windows';
 const macosOutputDir = 'assets/images/tray/macos';
 const statusIconNames = ['status_1', 'status_2', 'status_3', 'status_4'];
 const macosStatusIconSources = {
-  'status_1': '$sourceDir/glyph.svg',
+  'status_1': '$sourceDir/status_1.svg',
   'status_4': '$sourceDir/status_4.svg',
 };
 const trayBaseSize = 18;
 const trayScales = [1, 2, 3, 4];
-const appIconSource = 'assets/images/icon.png';
+const appIconSource = '$sourceDir/sangfor_connect.svg';
+const appIconPng = 'assets/images/icon.png';
 const appIconOutput = 'windows/runner/resources/app_icon.ico';
+const appIconAssetIco = 'assets/images/icon.ico';
+const macosAppIconDir = 'macos/Runner/Assets.xcassets/AppIcon.appiconset';
+const macosAppIconSizes = [16, 32, 64, 128, 256, 512, 1024];
 
 Future<void> main() async {
   final rsvgConvert = await _findExecutable('rsvg-convert');
@@ -61,8 +65,15 @@ Future<void> main() async {
         macosOutputDir,
       );
     }
-    final appIcon = await renderer.wrapRaster(File(appIconSource));
+    final appIcon = File(appIconSource);
+    await File(appIconPng).writeAsBytes(await renderer.render(appIcon, 1024));
     await _writeIco(renderer, appIcon, File(appIconOutput));
+    await _writeIco(renderer, appIcon, File(appIconAssetIco));
+    for (final size in macosAppIconSizes) {
+      final output = File('$macosAppIconDir/app_icon_$size.png');
+      await output.writeAsBytes(await renderer.render(appIcon, size));
+      stdout.writeln('Generated ${output.path}');
+    }
   } finally {
     if (tempDir.existsSync()) {
       await tempDir.delete(recursive: true);

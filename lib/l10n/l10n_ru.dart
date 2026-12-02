@@ -309,10 +309,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get sendFromPhonePermissionDenied =>
-      'Чтобы получить ссылку с телефона, FlClash нужно разрешение «Устройства поблизости» для доступа к локальной сети. Включите его в настройках приложения.';
+      'Чтобы получить ссылку с телефона, Sangfor Connect нужно разрешение «Устройства поблизости» для доступа к локальной сети. Включите его в настройках приложения.';
 
   @override
-  String get sendFromPhonePageTitle => 'Отправить ссылку в FlClash';
+  String get sendFromPhonePageTitle => 'Отправить ссылку в Sangfor Connect';
 
   @override
   String get sendFromPhonePageHint => 'Ссылка на подписку или ссылка на прокси';
@@ -329,7 +329,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get shareQrcodeTip =>
-      'Отсканируйте в FlClash на другом устройстве, чтобы импортировать этот профиль.';
+      'Отсканируйте в Sangfor Connect на другом устройстве, чтобы импортировать этот профиль.';
 
   @override
   String get qrcodeTooLongTip =>
@@ -415,7 +415,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get desc =>
-      'Многоплатформенный прокси-клиент на основе ClashMeta: простой и удобный, с открытым исходным кодом и без рекламы.';
+      'Кроссплатформенный клиент с открытым исходным кодом для aTrust и EasyConnect.';
 
   @override
   String get startVpn => 'Запуск VPN…';
@@ -1183,39 +1183,39 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get disclaimerDesc =>
-      'Перед использованием FlClash («Программа») внимательно прочитайте это заявление и убедитесь, что понимаете его. Нажимая «Согласен», вы подтверждаете, что прочитали и поняли изложенное ниже. Если не хотите продолжать, нажмите «Выход».';
+      'Перед использованием Sangfor Connect («Программа») прочитайте это заявление. Нажмите «Согласен», чтобы продолжить, или «Выход», чтобы закрыть приложение.';
 
   @override
   String get disclaimerSoftwareTitle => 'Характер программы';
 
   @override
   String get disclaimerSoftwareContent =>
-      'Программа — это клиент сетевого прокси с открытым исходным кодом на основе ядра Clash.Meta (mihomo). Она предоставляет только локальные инструменты: управление конфигурациями, маршрутизацию по правилам и пересылку трафика.';
+      'Sangfor Connect — клиент с открытым исходным кодом для aTrust и EasyConnect. Он управляет учётными записями шлюзов и направляет трафик к разрешённым шлюзом ресурсам.';
 
   @override
   String get disclaimerNoServiceStatement =>
-      'Сама Программа не предоставляет прокси-серверы, узлы, подписки или услуги доступа к сети и не состоит в партнёрских, агентских или гарантийных отношениях с поставщиками таких услуг.';
+      'Вам нужны адрес шлюза и разрешённая организацией учётная запись. Программа не предоставляет услуги шлюза и не выдаёт доступ к ресурсам.';
 
   @override
   String get disclaimerUsageTitle => 'Об использовании';
 
   @override
   String get disclaimerUsageContent =>
-      'Любая коммерческая деятельность с использованием Программы, включая платное распространение, продажу в комплекте или использование в составе коммерческого сервиса, не связана с разработчиками Программы, которые её не одобряют, не поддерживают и не гарантируют.\n\nВы сами отвечаете за соблюдение законов страны или региона, где находитесь, и несёте последствия любого незаконного использования Программы.';
+      'Используйте Программу только со шлюзами и учётными записями, к которым у вас есть разрешение на доступ. Соблюдайте применимые законы и сетевые правила вашей организации.';
 
   @override
   String get disclaimerResponsibilityTitle => 'Ваша ответственность';
 
   @override
   String get disclaimerResponsibilityContent =>
-      'Вы самостоятельно убеждаетесь, что использование Программы законно в вашей стране или регионе, и единолично несёте юридическую ответственность за все действия с ней и их последствия.\n\nПодписки, узлы и конфигурации, которые вы импортируете, выбираете вы сами. Законность их источника, безопасность содержимого и надёжность сервиса — вопрос между вами и их поставщиками.';
+      'Используйте только шлюзы и учётные записи, к которым у вас есть доступ, и соблюдайте применимые законы и сетевые правила организации. Защищайте данные учётной записи и используйте Программу ответственно.';
 
   @override
   String get disclaimerThirdPartyTitle => 'Сторонний контент';
 
   @override
   String get disclaimerThirdPartyContent =>
-      'Ссылки на подписки, файлы конфигурации, наборы правил, скрипты, внешние ресурсы и внешние ссылки предоставляются третьими лицами. Разработчики не могут проверять и не проверяют их законность, точность, безопасность и доступность и не дают на них никаких гарантий.\n\nУтечка данных, финансовые потери, блокировка аккаунта или иной ущерб, вызванные сторонним контентом, урегулируются между вами и третьим лицом; разработчики не несут за это никакой ответственности.';
+      'Администратор шлюза управляет аутентификацией, правами доступа к ресурсам и доступностью сервиса. По вопросам учётной записи или доступа обращайтесь к администратору. Sangfor Connect — независимый проект, а не официальный клиент Sangfor.';
 
   @override
   String get disclaimerWarrantyTitle => 'Отсутствие гарантий';
@@ -1236,7 +1236,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get disclaimerPrivacyContent =>
-      'Программа не собирает и не отправляет адреса ваших подписок, сведения об узлах, содержимое конфигураций, посещённые сайты, записи о подключениях, содержимое трафика и журналы. Эти данные хранятся только на вашем устройстве, и у разработчиков нет к ним доступа.\n\nПрограмма обращается к сети только при использовании соответствующих функций, например загружает указанный вами адрес подписки при обновлении профиля или обращается к GitHub при проверке обновлений.\n\nПрограмма не содержит никаких сервисов статистики или отчётов о сбоях ни на одной платформе.';
+      'При подключении данные аутентификации отправляются на настроенный шлюз. Трафик к разрешённым ресурсам проходит через него, остальной трафик подключается напрямую. Экспортированные резервные копии и журналы могут содержать данные учётной записи или сети.\n\nПроверка обновлений обращается к GitHub.';
 
   @override
   String get disclaimerLicenseTitle => 'Лицензия с открытым исходным кодом';
@@ -1258,30 +1258,6 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get disclaimerAcceptContent =>
       'Это заявление описывает характер, риски и ответственность при использовании Программы. Оно не является дополнительным условием к GPL-3.0 и не ограничивает никаких прав, которые даёт вам эта лицензия, включая право запускать, копировать, изменять и распространять Программу. При расхождении действует GPL-3.0.';
-
-  @override
-  String get disclaimerRestateTitle => 'Повторите заявление';
-
-  @override
-  String get disclaimerRestateTip =>
-      'Чтобы подтвердить, что вы ознакомились с ним, полностью введите следующее заявление в поле ниже:';
-
-  @override
-  String get disclaimerRestateHint => 'Введите заявление выше';
-
-  @override
-  String get disclaimerRestateMismatch => 'Не совпадает с текстом заявления';
-
-  @override
-  String get disclaimerAcknowledgeTitle => 'Подтвердите заявление';
-
-  @override
-  String get disclaimerAcknowledgeTip =>
-      'Чтобы подтвердить, что вы ознакомились с ним, прочитайте следующее заявление и отметьте пункт ниже:';
-
-  @override
-  String get disclaimerAcknowledgeLabel =>
-      'Я прочитал(а) и понимаю это заявление';
 
   @override
   String get agree => 'Согласен';
@@ -2168,7 +2144,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get helperCorruptTip =>
-      'Служба Helper недоступна, поэтому TUN-режим включить нельзя. Переустановите FlClash.';
+      'Служба Helper недоступна, поэтому TUN-режим включить нельзя. Переустановите Sangfor Connect.';
 
   @override
   String get tunAuthorizationFailed =>
@@ -2179,12 +2155,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String coreBlockedByPolicyTip(Object code) {
-    return 'Windows отказалась запускать FlClashCore.exe (ошибка $code). Политики контроля приложений, такие как Smart App Control или AppLocker, блокируют неподписанные программы; разрешите FlClash в этой политике или отключите её и повторите попытку.';
+    return 'Windows отказалась запускать FlClashCore.exe (ошибка $code). Политики контроля приложений, такие как Smart App Control или AppLocker, блокируют неподписанные программы; разрешите Sangfor Connect в этой политике или отключите её и повторите попытку.';
   }
 
   @override
   String get coreBlockedBySmartAppControlTip =>
-      'Smart App Control в Windows заблокировал неподписанный FlClashCore.exe. Откройте Безопасность Windows → Управление приложениями и браузером → Параметры Smart App Control, выберите «Выкл.» и снова запустите FlClash. Повторно включить Smart App Control без переустановки Windows нельзя.';
+      'Smart App Control в Windows заблокировал неподписанный FlClashCore.exe. Откройте Безопасность Windows → Управление приложениями и браузером → Параметры Smart App Control, выберите «Выкл.» и снова запустите Sangfor Connect. Повторно включить Smart App Control без переустановки Windows нельзя.';
 
   @override
   String get hideFromList => 'Скрыть из списка';
@@ -3033,7 +3009,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get initFailedTip =>
-      'При запуске FlClash произошла ошибка, и работа не может быть продолжена. Скопируйте подробности, чтобы сообщить о проблеме. Если ошибка повторяется, очистка данных обычно позволяет снова запустить приложение.';
+      'При запуске Sangfor Connect произошла ошибка, и работа не может быть продолжена. Скопируйте подробности, чтобы сообщить о проблеме. Если ошибка повторяется, очистка данных обычно позволяет снова запустить приложение.';
 
   @override
   String get errorDetails => 'Подробности ошибки';
@@ -3646,7 +3622,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get mitmEnableTip =>
-      'FlClash сможет читать всё, что отправляется на расшифровываемые узлы, включая cookie и пароли. Включайте только для узлов, которые нужно перезаписывать.';
+      'Sangfor Connect сможет читать всё, что отправляется на расшифровываемые узлы, включая cookie и пароли. Включайте только для узлов, которые нужно перезаписывать.';
 
   @override
   String get generateCertificate => 'Создать сертификат';
@@ -3656,7 +3632,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get regenerateCertificateTip =>
-      'Новый сертификат заменит текущий; FlClash по возможности удалит текущий из доверенных корневых сертификатов этого устройства. На каждое другое устройство, доверяющее текущему, нужно установить новый.';
+      'Новый сертификат заменит текущий; Sangfor Connect по возможности удалит текущий из доверенных корневых сертификатов этого устройства. На каждое другое устройство, доверяющее текущему, нужно установить новый.';
 
   @override
   String get exportCertificate => 'Экспортировать сертификат';
@@ -3769,7 +3745,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String mitmOldSystemCertificateLeftTip(Object name) {
-    return 'Старый сертификат $name всё ещё среди доверенных системных сертификатов. Разрешите FlClash доступ root в менеджере root и создайте сертификат заново или удалите там модуль «FlClash MITM CA» и перезагрузите устройство.';
+    return 'Старый сертификат $name всё ещё среди доверенных системных сертификатов. Разрешите Sangfor Connect доступ root в менеджере root и создайте сертификат заново или удалите там модуль «FlClash MITM CA» и перезагрузите устройство.';
   }
 
   @override
@@ -3795,14 +3771,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get mitmRemoveSystemCertificateTip =>
-      'Сертификат добавлен в систему root-модулем «FlClash MITM CA». Разрешите FlClash доступ root в менеджере root и повторите попытку или удалите там модуль и перезагрузите устройство.';
+      'Сертификат добавлен в систему root-модулем «FlClash MITM CA». Разрешите Sangfor Connect доступ root в менеджере root и повторите попытку или удалите там модуль и перезагрузите устройство.';
 
   @override
   String get mitmDecryptHost => 'Расшифровывать этот хост';
 
   @override
   String mitmDecryptHostTip(Object host) {
-    return 'Добавить $host в список имён хостов? FlClash сможет читать всё, что на него отправляется, включая cookie и пароли.';
+    return 'Добавить $host в список имён хостов? Sangfor Connect сможет читать всё, что на него отправляется, включая cookie и пароли.';
   }
 
   @override
@@ -3950,7 +3926,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get mitmSkipDeviceRule =>
-      'Этому правилу нужны сведения об устройстве или сети, которые FlClash не может получить';
+      'Этому правилу нужны сведения об устройстве или сети, которые Sangfor Connect не может получить';
 
   @override
   String get mitmSkipRequirement =>
@@ -3958,7 +3934,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get mitmSkipManagedCa =>
-      'Сертификатом ЦС управляет FlClash; модуль не может его изменить';
+      'Сертификатом ЦС управляет Sangfor Connect; модуль не может его изменить';
 
   @override
   String get mitmSkipProxies =>
@@ -3966,11 +3942,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get mitmSkipAppOnly =>
-      'Это функция исходного приложения, которой нет в FlClash';
+      'Это функция исходного приложения, которой нет в Sangfor Connect';
 
   @override
   String get mitmSkipReflect =>
-      'FlClash не может отправить пакеты обратно отправителю';
+      'Sangfor Connect не может отправить пакеты обратно отправителю';
 
   @override
   String get mitmSkipConditional => 'Условные перезаписи не поддерживаются';
@@ -4129,7 +4105,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get updateRestartTip =>
-      'FlClash закроется для установки обновления и снова откроется после завершения.';
+      'Sangfor Connect закроется для установки обновления и снова откроется после завершения.';
 
   @override
   String get updateDownloadFailed => 'Не удалось загрузить обновление.';

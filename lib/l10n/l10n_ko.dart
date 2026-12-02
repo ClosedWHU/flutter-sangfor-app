@@ -302,10 +302,10 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get sendFromPhonePermissionDenied =>
-      '휴대폰에서 링크를 받으려면 FlClash가 로컬 네트워크에 접근할 수 있도록 \'근처 기기\' 권한이 필요합니다. 앱 설정에서 켜 주세요.';
+      '휴대폰에서 링크를 받으려면 Sangfor Connect가 로컬 네트워크에 접근할 수 있도록 \'근처 기기\' 권한이 필요합니다. 앱 설정에서 켜 주세요.';
 
   @override
-  String get sendFromPhonePageTitle => 'FlClash로 링크 보내기';
+  String get sendFromPhonePageTitle => 'Sangfor Connect로 링크 보내기';
 
   @override
   String get sendFromPhonePageHint => '구독 링크 또는 프록시 공유 링크';
@@ -320,7 +320,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get sendFromPhoneConfirmTitle => '휴대폰에서 받은 링크를 가져올까요?';
 
   @override
-  String get shareQrcodeTip => '다른 기기의 FlClash로 스캔하면 이 프로필을 가져올 수 있습니다.';
+  String get shareQrcodeTip =>
+      '다른 기기의 Sangfor Connect로 스캔하면 이 프로필을 가져올 수 있습니다.';
 
   @override
   String get qrcodeTooLongTip => '이 링크는 너무 길어 QR 코드로 만들 수 없습니다. 링크 복사를 사용하세요.';
@@ -401,8 +402,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get tabAnimation => '탭 애니메이션';
 
   @override
-  String get desc =>
-      'ClashMeta 기반의 멀티 플랫폼 프록시 클라이언트로, 간편하게 사용할 수 있으며 오픈 소스이고 광고가 없습니다.';
+  String get desc => '오픈 소스 멀티플랫폼 aTrust 및 EasyConnect 클라이언트입니다.';
 
   @override
   String get startVpn => 'VPN 시작 중…';
@@ -1148,39 +1148,39 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get disclaimerDesc =>
-      'FlClash(이하 \"본 소프트웨어\")를 사용하기 전에 본 고지를 주의 깊게 읽고 충분히 이해해 주세요. \"동의\"를 누르면 아래 내용을 읽고 이해했음을 뜻합니다. 계속하지 않으려면 \"종료\"를 누르세요.';
+      'Sangfor Connect(이하 ‘본 소프트웨어’)를 사용하기 전에 이 안내를 읽어 주세요. ‘동의’를 선택하면 계속 진행하고, ‘종료’를 선택하면 앱을 닫습니다.';
 
   @override
   String get disclaimerSoftwareTitle => '소프트웨어의 성격';
 
   @override
   String get disclaimerSoftwareContent =>
-      '본 소프트웨어는 Clash.Meta(mihomo) 코어를 기반으로 한 오픈 소스 네트워크 프록시 클라이언트입니다. 구성 관리, 규칙 기반 라우팅, 트래픽 전달과 같은 로컬 도구만 제공합니다.';
+      'Sangfor Connect는 오픈 소스 aTrust 및 EasyConnect 클라이언트입니다. 게이트웨이 계정을 관리하고 게이트웨이가 허용한 리소스로 트래픽을 전달합니다.';
 
   @override
   String get disclaimerNoServiceStatement =>
-      '본 소프트웨어 자체는 프록시 서버, 노드, 구독, 네트워크 접속 서비스를 일절 제공하지 않으며, 이러한 서비스의 어떤 제공자와도 제휴, 대리 또는 보증 관계가 없습니다.';
+      '소속 조직에서 제공한 게이트웨이 주소와 승인된 계정이 필요합니다. 본 소프트웨어는 게이트웨이 서비스를 제공하거나 리소스 접근 권한을 부여하지 않습니다.';
 
   @override
   String get disclaimerUsageTitle => '사용 안내';
 
   @override
   String get disclaimerUsageContent =>
-      '유료 배포, 끼워 팔기, 상용 서비스의 일부로 사용하는 것 등 누구든 본 소프트웨어로 하는 상업 활동은 본 소프트웨어의 개발자와 무관하며, 개발자는 이를 보증하거나 지원하거나 보장하지 않습니다.\n\n거주 국가 또는 지역의 법령은 직접 준수해야 하며, 본 소프트웨어를 불법적으로 사용하여 생긴 결과는 본인이 책임집니다.';
+      '접근 권한이 있는 게이트웨이와 계정으로만 본 소프트웨어를 사용하세요. 관련 법률과 소속 조직의 네트워크 이용 규정을 준수하세요.';
 
   @override
   String get disclaimerResponsibilityTitle => '사용자의 책임';
 
   @override
   String get disclaimerResponsibilityContent =>
-      '본 소프트웨어의 사용이 거주지에서 적법한지 확인할 책임은 사용자에게 있으며, 본 소프트웨어로 한 모든 행위와 그 결과에 대한 법적 책임은 사용자 본인이 부담합니다.\n\n가져오는 구독, 노드, 구성은 사용자 본인의 선택입니다. 출처의 적법성, 콘텐츠의 안전성, 서비스의 신뢰성은 사용자와 해당 제공자 사이의 문제입니다.';
+      '접근 권한이 있는 게이트웨이와 계정만 사용하고 관련 법률과 소속 조직의 네트워크 정책을 준수하세요. 계정 정보를 안전하게 보관하고 본 소프트웨어를 책임 있게 사용하세요.';
 
   @override
   String get disclaimerThirdPartyTitle => '제3자 콘텐츠';
 
   @override
   String get disclaimerThirdPartyContent =>
-      '구독 링크, 구성 파일, 규칙 세트, 스크립트, 외부 리소스, 외부 링크는 모두 제3자가 제공합니다. 개발자는 이들의 적법성, 정확성, 안전성, 가용성을 심사하거나 보증할 수 없으며 보증하지 않습니다.\n\n제3자 콘텐츠로 인한 데이터 유출, 금전적 손실, 계정 정지 및 기타 손해는 사용자와 해당 제3자 사이에서 해결해야 하며, 개발자는 이에 대해 책임을 지지 않습니다.';
+      '게이트웨이 인증, 리소스 권한, 서비스 이용 가능 여부는 게이트웨이 관리자가 관리합니다. 계정이나 접근 문제는 관리자에게 문의하세요. Sangfor Connect는 독립 프로젝트이며 Sangfor 공식 클라이언트가 아닙니다.';
 
   @override
   String get disclaimerWarrantyTitle => '보증 부인';
@@ -1201,7 +1201,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get disclaimerPrivacyContent =>
-      '본 소프트웨어는 구독 URL, 노드 정보, 구성 내용, 방문한 웹사이트, 연결 기록, 트래픽 내용, 로그를 수집하거나 업로드하지 않습니다. 이 데이터는 사용자의 기기에만 저장되며 개발자는 접근할 수 없습니다.\n\n본 소프트웨어는 프로필을 업데이트할 때 사용자가 입력한 구독 URL을 가져오거나 업데이트를 확인할 때 GitHub에 접속하는 등 기능이 필요할 때만 네트워크에 접속합니다.\n\n본 소프트웨어에는 어떤 플랫폼에서도 분석 또는 비정상 종료 보고 서비스가 포함되어 있지 않습니다.';
+      '연결하면 인증 정보가 설정한 게이트웨이로 전송됩니다. 허용된 리소스의 트래픽은 게이트웨이를 거치고 그 외 트래픽은 직접 연결됩니다. 내보낸 백업과 로그에 계정 또는 네트워크 정보가 포함될 수 있으니 안전하게 보관하세요.\n\n업데이트 확인 시 GitHub에 연결합니다.';
 
   @override
   String get disclaimerLicenseTitle => '오픈 소스 라이선스';
@@ -1223,29 +1223,6 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get disclaimerAcceptContent =>
       '본 고지는 소프트웨어의 성격, 위험, 책임을 설명하는 것으로, GPL-3.0에 더해지는 추가 조항이 아니며 해당 라이선스가 부여하는 실행, 복제, 수정, 배포 등 어떤 권리도 제한하지 않습니다. 둘이 다를 경우 GPL-3.0이 우선합니다.';
-
-  @override
-  String get disclaimerRestateTitle => '문구 다시 입력';
-
-  @override
-  String get disclaimerRestateTip =>
-      '내용을 이해했는지 확인하기 위해 아래 입력란에 다음 문구를 그대로 입력하세요.';
-
-  @override
-  String get disclaimerRestateHint => '위 문구를 입력하세요';
-
-  @override
-  String get disclaimerRestateMismatch => '문구와 일치하지 않습니다';
-
-  @override
-  String get disclaimerAcknowledgeTitle => '문구 확인';
-
-  @override
-  String get disclaimerAcknowledgeTip =>
-      '내용을 이해했는지 확인하기 위해 다음 문구를 읽고 아래 항목에 체크하세요.';
-
-  @override
-  String get disclaimerAcknowledgeLabel => '이 문구를 읽고 이해했습니다';
 
   @override
   String get agree => '동의';
@@ -2119,7 +2096,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get helperCorruptTip =>
-      '헬퍼 서비스를 사용할 수 없어 TUN 모드를 켤 수 없습니다. FlClash를 다시 설치하여 복구하세요.';
+      '헬퍼 서비스를 사용할 수 없어 TUN 모드를 켤 수 없습니다. Sangfor Connect를 다시 설치하여 복구하세요.';
 
   @override
   String get tunAuthorizationFailed => 'TUN 권한을 얻지 못해 끄기로 되돌렸습니다.';
@@ -2129,12 +2106,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String coreBlockedByPolicyTip(Object code) {
-    return 'Windows에서 FlClashCore.exe 실행을 거부했습니다(오류 $code). Smart App Control이나 AppLocker와 같은 앱 제어 정책이 서명되지 않은 프로그램을 차단합니다. 해당 정책에서 FlClash를 허용하거나 정책을 끈 후 다시 시도하세요.';
+    return 'Windows에서 FlClashCore.exe 실행을 거부했습니다(오류 $code). Smart App Control이나 AppLocker와 같은 앱 제어 정책이 서명되지 않은 프로그램을 차단합니다. 해당 정책에서 Sangfor Connect를 허용하거나 정책을 끈 후 다시 시도하세요.';
   }
 
   @override
   String get coreBlockedBySmartAppControlTip =>
-      '서명되지 않아 Windows Smart App Control이 FlClashCore.exe를 차단했습니다. Windows 보안 → 앱 및 브라우저 컨트롤 → Smart App Control 설정에서 끔을 선택한 후 FlClash를 다시 시작하세요. Smart App Control은 Windows를 다시 설치하지 않으면 다시 켤 수 없습니다.';
+      '서명되지 않아 Windows Smart App Control이 FlClashCore.exe를 차단했습니다. Windows 보안 → 앱 및 브라우저 컨트롤 → Smart App Control 설정에서 끔을 선택한 후 Sangfor Connect를 다시 시작하세요. Smart App Control은 Windows를 다시 설치하지 않으면 다시 켤 수 없습니다.';
 
   @override
   String get hideFromList => '목록에서 숨기기';
@@ -2942,7 +2919,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get initFailedTip =>
-      'FlClash를 시작하는 중 오류가 발생하여 계속할 수 없습니다. 세부 정보를 복사하여 문제를 보고하세요. 문제가 계속되면 데이터를 지우면 대개 앱이 다시 시작됩니다.';
+      'Sangfor Connect를 시작하는 중 오류가 발생하여 계속할 수 없습니다. 세부 정보를 복사하여 문제를 보고하세요. 문제가 계속되면 데이터를 지우면 대개 앱이 다시 시작됩니다.';
 
   @override
   String get errorDetails => '오류 세부 정보';
@@ -3544,7 +3521,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get mitmEnableTip =>
-      '켜면 FlClash가 복호화되는 호스트로 보내는 모든 내용을 읽을 수 있습니다(쿠키와 비밀번호 포함). 재작성이 필요한 호스트에만 켜세요.';
+      '켜면 Sangfor Connect가 복호화되는 호스트로 보내는 모든 내용을 읽을 수 있습니다(쿠키와 비밀번호 포함). 재작성이 필요한 호스트에만 켜세요.';
 
   @override
   String get generateCertificate => '인증서 생성';
@@ -3554,7 +3531,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get regenerateCertificateTip =>
-      '새 인증서가 현재 인증서를 대체하며, FlClash는 가능한 경우 현재 인증서를 이 기기의 신뢰할 수 있는 루트에서 제거합니다. 현재 인증서를 신뢰하는 다른 모든 기기에는 새 인증서를 설치해야 합니다.';
+      '새 인증서가 현재 인증서를 대체하며, Sangfor Connect는 가능한 경우 현재 인증서를 이 기기의 신뢰할 수 있는 루트에서 제거합니다. 현재 인증서를 신뢰하는 다른 모든 기기에는 새 인증서를 설치해야 합니다.';
 
   @override
   String get exportCertificate => '인증서 내보내기';
@@ -3662,7 +3639,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String mitmOldSystemCertificateLeftTip(Object name) {
-    return '이전 인증서 $name이(가) 시스템의 신뢰할 수 있는 인증서에 남아 있습니다. 루트 관리자에서 FlClash의 루트 권한을 허용한 뒤 다시 생성하거나, 그곳에서 \'FlClash MITM CA\' 모듈을 제거하고 다시 시작하세요.';
+    return '이전 인증서 $name이(가) 시스템의 신뢰할 수 있는 인증서에 남아 있습니다. 루트 관리자에서 Sangfor Connect의 루트 권한을 허용한 뒤 다시 생성하거나, 그곳에서 \'FlClash MITM CA\' 모듈을 제거하고 다시 시작하세요.';
   }
 
   @override
@@ -3688,14 +3665,14 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get mitmRemoveSystemCertificateTip =>
-      '인증서는 루트 모듈 \'FlClash MITM CA\'가 시스템에 추가했습니다. 루트 관리자에서 FlClash의 루트 권한을 허용한 뒤 다시 시도하거나, 그곳에서 모듈을 제거하고 다시 시작하세요.';
+      '인증서는 루트 모듈 \'FlClash MITM CA\'가 시스템에 추가했습니다. 루트 관리자에서 Sangfor Connect의 루트 권한을 허용한 뒤 다시 시도하거나, 그곳에서 모듈을 제거하고 다시 시작하세요.';
 
   @override
   String get mitmDecryptHost => '이 호스트 복호화';
 
   @override
   String mitmDecryptHostTip(Object host) {
-    return '$host을(를) 호스트 이름 목록에 추가할까요? FlClash가 쿠키와 비밀번호를 포함해 이 호스트로 보내는 내용을 읽을 수 있습니다.';
+    return '$host을(를) 호스트 이름 목록에 추가할까요? Sangfor Connect가 쿠키와 비밀번호를 포함해 이 호스트로 보내는 내용을 읽을 수 있습니다.';
   }
 
   @override
@@ -3841,22 +3818,24 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get mitmSkipDeviceRule =>
-      '이 규칙에는 FlClash가 읽을 수 없는 기기 또는 네트워크 정보가 필요합니다';
+      '이 규칙에는 Sangfor Connect가 읽을 수 없는 기기 또는 네트워크 정보가 필요합니다';
 
   @override
   String get mitmSkipRequirement => '이 기기는 이 줄의 사용 조건을 충족하지 않습니다';
 
   @override
-  String get mitmSkipManagedCa => 'CA 인증서는 FlClash가 관리하며 모듈이 변경할 수 없습니다';
+  String get mitmSkipManagedCa =>
+      'CA 인증서는 Sangfor Connect가 관리하며 모듈이 변경할 수 없습니다';
 
   @override
   String get mitmSkipProxies => '모듈은 프록시와 프록시 그룹을 변경할 수 없습니다';
 
   @override
-  String get mitmSkipAppOnly => '원래 앱에만 있는 기능으로, FlClash에는 대응하는 항목이 없습니다';
+  String get mitmSkipAppOnly =>
+      '원래 앱에만 있는 기능으로, Sangfor Connect에는 대응하는 항목이 없습니다';
 
   @override
-  String get mitmSkipReflect => 'FlClash는 패킷을 보낸 쪽으로 되돌려 보낼 수 없습니다';
+  String get mitmSkipReflect => 'Sangfor Connect는 패킷을 보낸 쪽으로 되돌려 보낼 수 없습니다';
 
   @override
   String get mitmSkipConditional => '조건부 재작성은 지원되지 않습니다';
@@ -4009,7 +3988,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get updateNotVerified => '다운로드한 업데이트를 확인할 수 없습니다.';
 
   @override
-  String get updateRestartTip => '업데이트를 설치하기 위해 FlClash가 종료되며, 완료되면 다시 열립니다.';
+  String get updateRestartTip =>
+      '업데이트를 설치하기 위해 Sangfor Connect가 종료되며, 완료되면 다시 열립니다.';
 
   @override
   String get updateDownloadFailed => '업데이트를 다운로드할 수 없습니다.';

@@ -4,7 +4,7 @@
 
 # Sangfor Connect
 
-基于 FlClash 精美界面打造的多平台 aTrust / EasyConnect 客户端。
+开源的多平台 aTrust / EasyConnect 客户端。
 
 [English](README.md) · **简体中文**
 
@@ -24,7 +24,7 @@
 - **服务器资源分流**：服务器下发名单内的资源走 VPN 隧道，其他流量直接连接，符合 Sangfor 网关只对授权资源提供代理的模型。
 - **统一本地代理入口**：应用在本机回环地址同时兼容 HTTP 与 SOCKS5 客户端，并在转发前根据服务器资源名单选择隧道或直连。
 - **系统 VPN**：Android VpnService 与桌面 TUN 转发服务器资源流量，并处理 aTrust 仅支持 TCP 隧道的资源。
-- **保留 FlClash 界面体系**：Material You 动态取色、明暗主题、连续圆角、桌面与移动端自适应布局、底部表单、托盘与备份恢复。
+- **自适应界面**：Material You 动态取色、明暗主题、连续圆角、桌面与移动端自适应布局、底部表单、托盘与备份恢复。
 - **密码与验证码登录**：支持 Dart 连接器暴露的短信、TOTP、RADIUS 等二次认证输入流程。
 
 原 Clash 的订阅、代理组、节点选择和复杂规则编辑流程已被有意移除。本应用不是通用 Clash 客户端。
@@ -51,7 +51,7 @@ flutter pub get
 dart run tool/package.dart android   # 或 windows、macos、linux
 ```
 
-产物位于 `dist/`。从 FlClash 继承的原生辅助库会随 Flutter 构建一起编译。
+产物位于 `dist/`，命名为 `Sangfor-<version>-<os>-<arch>[-<form>].<ext>`。原生辅助库会随 Flutter 构建一起编译。
 
 ## 状态
 
@@ -61,7 +61,7 @@ dart run tool/package.dart android   # 或 windows、macos、linux
 
 本项目组合并改进了以下项目的工作：
 
-- [chen08209/FlClash](https://github.com/chen08209/FlClash) —— 本客户端所基于的应用外壳、界面系统和平台集成。
+- [FlClash](https://github.com/chen08209/FlClash) —— 本客户端所基于的应用外壳、界面系统和平台集成。
 - [TsinbeiLabs/flutter_sangfor](https://github.com/TsinbeiLabs/flutter_sangfor) —— Dart 深信服协议、认证、隧道和资源分流实现。
 - [Mythologyli/zju-connect](https://github.com/Mythologyli/zju-connect) —— aTrust L3 隧道、逐流认证、连接跟踪和 TCP 隧道参考。
 - [GayStudio/EasierConnect](https://github.com/GayStudio/EasierConnect) —— EasyConnect XML 控制面参考。

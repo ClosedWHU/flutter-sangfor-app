@@ -1,5 +1,5 @@
 name: fl_clash
-description: A multi-platform aTrust and EasyConnect client built on the FlClash interface.
+description: An open-source multi-platform aTrust and EasyConnect client.
 publish_to: 'none'
 version: 0.9.5+2026110401
 environment:

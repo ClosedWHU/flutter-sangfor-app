@@ -4,7 +4,7 @@
 
 # Sangfor Connect
 
-A multi-platform aTrust and EasyConnect client with the polished interface of FlClash.
+An open-source, multi-platform aTrust and EasyConnect client.
 
 **English** · [简体中文](README_zh_CN.md)
 
@@ -27,7 +27,7 @@ A multi-platform aTrust and EasyConnect client with the polished interface of Fl
 - **One local proxy endpoint**: the app listens on loopback and accepts both HTTP and SOCKS5 clients, then applies the
   server resource list before choosing the tunnel or a direct connection.
 - **System VPN**: Android VpnService and desktop TUN adapters carry server resource traffic, including aTrust TCP-only resources.
-- **The FlClash interface**: Material You color, light and dark themes, continuous corners, adaptive desktop and mobile
+- **Adaptive interface**: Material You color, light and dark themes, continuous corners, adaptive desktop and mobile
   layouts, sheets, tray integration and backup/restore.
 - **Password and verification-code sign-in flows**, including the secondary authentication prompts exposed by the
   Dart connectors.
@@ -60,7 +60,7 @@ flutter pub get
 dart run tool/package.dart android   # or windows, macos, linux
 ```
 
-Packages land in `dist/`. Native helper libraries inherited from FlClash are compiled as part of the Flutter build.
+Packages land in `dist/` as `Sangfor-<version>-<os>-<arch>[-<form>].<ext>`. Native helper libraries are compiled as part of the Flutter build.
 
 ## Status
 
@@ -74,7 +74,7 @@ authorized server before relying on it. Desktop privilege prompts and background
 
 This project combines and adapts work from the following projects:
 
-- [chen08209/FlClash](https://github.com/chen08209/FlClash) — the application shell, interface system and platform
+- [FlClash](https://github.com/chen08209/FlClash) — the application shell, interface system and platform
   integration on which this client is based.
 - [TsinbeiLabs/flutter_sangfor](https://github.com/TsinbeiLabs/flutter_sangfor) — the Dart Sangfor protocol,
   authentication, tunnel and resource-routing implementation.

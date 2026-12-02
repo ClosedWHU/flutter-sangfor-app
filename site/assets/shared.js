@@ -1,7 +1,7 @@
 globalThis.FlClashSite = (() => {
   'use strict';
 
-  const REPO = 'https://github.com/chen08209/FlClash';
+  const REPO = 'https://github.com/ClosedWHU/flutter-sangfor-app';
   const FIRST_PAGE = 6;
   const MAX_STAGGER = 16;
   const TYPE_BY_TITLE = {
@@ -17,17 +17,17 @@ globalThis.FlClashSite = (() => {
 
   const STRINGS = {
     en: {
-      pageTitle: 'FlClash – Clash Meta (mihomo) proxy client for Android, Windows, macOS and Linux',
+      pageTitle: 'Sangfor Connect – aTrust and EasyConnect client',
       pageDescription:
-        'FlClash is a free, open-source Clash Meta (mihomo) proxy client for Android, Windows, macOS and Linux, with rule routing, TUN mode and subscription import. No ads.',
+        'Sangfor Connect is an open-source, multi-platform aTrust and EasyConnect client.',
       skip: 'Skip to downloads',
       langGroup: 'Language',
       heroFor: 'for',
-      heroLede: 'A multi-platform proxy client based on Clash Meta (mihomo). Simple to use, open source and ad-free.',
+      heroLede: 'Connect to your organization’s aTrust and EasyConnect gateways.',
       heroRelease: (v, d) => `${v} · ${d}`,
       ctaDownload: (p) => `Download for ${p}`,
       ctaChoose: 'Choose a download',
-      ctaIos: 'FlClash does not run on iOS. Pick a build for another device below.',
+      ctaIos: 'Sangfor Connect does not run on iOS. Choose a build for another device below.',
       scrollHint: 'Scroll for downloads and the changelog',
       dlTitle: 'Download',
       dlMeta: (v, d) => `Version ${v} · Released ${d}`,
@@ -56,9 +56,6 @@ globalThis.FlClashSite = (() => {
       noteDeb: '.deb package for Debian, Ubuntu and their derivatives',
       noteRpm: '.rpm package for Fedora, openSUSE and their derivatives',
       noteAppImage: 'Runs on most distributions without installing',
-      tipFdroidTitle: 'F-Droid',
-      tipFdroid: 'Add the FlClash repository to your F-Droid client to get updates there.',
-      tipFdroidLink: 'Open the F-Droid repository',
       tipIntentTitle: 'Automation',
       tipIntent: 'Other apps can start, stop or toggle the proxy with these intent actions.',
       tipBrewTitle: 'Homebrew',
@@ -87,21 +84,20 @@ globalThis.FlClashSite = (() => {
       footLicense: 'Free and open source under GPL-3.0.',
       footUpdated: 'This page updates with every release.',
       footReleases: 'Releases',
-      footTelegram: 'Telegram channel',
       stars: (n) => `${n} stars on GitHub`,
     },
     zh: {
-      pageTitle: 'FlClash – 基于 Clash Meta（mihomo）的多平台代理客户端，支持 Android、Windows、macOS、Linux',
+      pageTitle: 'Sangfor Connect – aTrust / EasyConnect 客户端',
       pageDescription:
-        'FlClash 是免费开源的 Clash Meta（mihomo）代理客户端，支持 Android、Windows、macOS 与 Linux，提供规则分流、TUN 模式与订阅导入，没有广告。',
+        'Sangfor Connect 是开源的多平台 aTrust / EasyConnect 客户端。',
       skip: '跳到下载',
       langGroup: '语言',
       heroFor: '适用于',
-      heroLede: '基于 Clash Meta（mihomo）内核的多平台代理客户端。简单易用，开源，无广告。',
+      heroLede: '连接所在组织的 aTrust 和 EasyConnect 网关。',
       heroRelease: (v, d) => `${v} · ${d}`,
       ctaDownload: (p) => `下载 ${p} 版`,
       ctaChoose: '选择下载版本',
-      ctaIos: 'FlClash 不支持 iOS，可以在下方选择其他设备的版本。',
+      ctaIos: 'Sangfor Connect 暂不支持 iOS，可在下方选择其他设备的版本。',
       scrollHint: '向下滚动查看下载和更新日志',
       dlTitle: '下载',
       dlMeta: (v, d) => `版本 ${v} · ${d}发布`,
@@ -130,9 +126,6 @@ globalThis.FlClashSite = (() => {
       noteDeb: '.deb 安装包，也适用于其衍生版',
       noteRpm: '.rpm 安装包，也适用于其衍生版',
       noteAppImage: '适用于多数发行版，无需安装',
-      tipFdroidTitle: 'F-Droid',
-      tipFdroid: '在 F-Droid 客户端中添加 FlClash 仓库，即可在那里接收更新。',
-      tipFdroidLink: '打开 F-Droid 仓库',
       tipIntentTitle: '自动化',
       tipIntent: '其他应用可以通过以下 Intent Action 启动、停止或切换代理。',
       tipBrewTitle: 'Homebrew',
@@ -160,7 +153,6 @@ globalThis.FlClashSite = (() => {
       footLicense: '以 GPL-3.0 协议免费开源。',
       footUpdated: '本页随每次发布自动更新。',
       footReleases: '发布页',
-      footTelegram: 'Telegram 频道',
       stars: (n) => `GitHub 上有 ${n} 个星标`,
     },
   };
