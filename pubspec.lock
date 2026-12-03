@@ -469,26 +469,26 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_sangfor
-      sha256: ba9b2a14ecd892e9bae26898808df19ce9f2007ab35463163101f1afc4197ea9
+      sha256: "6159e2dd751f76a1e8010fd5d45a97f8d8d912c925d161b1631e1093bb800c37"
       url: "https://pub.dev"
     source: hosted
-    version: "0.0.15"
+    version: "0.0.16"
   flutter_sangfor_atrust:
     dependency: "direct main"
     description:
       name: flutter_sangfor_atrust
-      sha256: adacb35e6900cef98221c04df95447b4ecdaf15b88d018e6d373b22bd37c024e
+      sha256: cb8cdeef74e2e08ba2a162750d0aca6ee54b14106249d8860af42910924dc819
       url: "https://pub.dev"
     source: hosted
-    version: "0.0.15"
+    version: "0.0.16"
   flutter_sangfor_easy_connect:
     dependency: "direct main"
     description:
       name: flutter_sangfor_easy_connect
-      sha256: d17597730ae7d5d6124eb0e20792c7befe82e67db74af9d0662565902e622ec1
+      sha256: "230715431f986cd56798b506413376914eb6e7c395d8448a42b7b0137f15ee44"
       url: "https://pub.dev"
     source: hosted
-    version: "0.0.15"
+    version: "0.0.16"
   flutter_svg:
     dependency: "direct main"
     description:

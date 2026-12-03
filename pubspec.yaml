@@ -46,9 +46,9 @@ dependencies:
   flutter_cache_manager: ^3.4.5
   crypto: ^3.0.7
   yaml: ^3.1.4
-  flutter_sangfor: ^0.0.15
-  flutter_sangfor_atrust: ^0.0.15
-  flutter_sangfor_easy_connect: ^0.0.15
+  flutter_sangfor: ^0.0.16
+  flutter_sangfor_atrust: ^0.0.16
+  flutter_sangfor_easy_connect: ^0.0.16
   drift: ^2.35.1
   drift_flutter: ^0.3.1
   rust_api:

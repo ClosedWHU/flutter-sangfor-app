@@ -118,7 +118,7 @@ class _AccountsViewState extends ConsumerState<AccountsView> {
   }
 }
 
-enum _AccountField { server, username, password, loginDomain }
+enum _AccountField { server, username, password }
 
 class AccountForm extends ConsumerStatefulWidget {
   const AccountForm({super.key, this.account});
@@ -175,13 +175,6 @@ class _AccountFormState extends ConsumerState<AccountForm> {
     }
     if (_passwordController.text.isEmpty) {
       return (field: _AccountField.password, message: l.emptyTip(l.password));
-    }
-    if (_type == SangforAccountType.atrust &&
-        _loginDomainController.text.trim().isEmpty) {
-      return (
-        field: _AccountField.loginDomain,
-        message: l.emptyTip(l.loginDomain),
-      );
     }
     return null;
   }
@@ -287,10 +280,9 @@ class _AccountFormState extends ConsumerState<AccountForm> {
             if (_type == SangforAccountType.atrust)
               FormRow(
                 title: l.loginDomain,
-                invalid: issue?.field == _AccountField.loginDomain,
                 trailing: FormRowTextField(
                   controller: _loginDomainController,
-                  hintText: l.required,
+                  hintText: l.optional,
                   textInputAction: TextInputAction.done,
                   autocorrect: false,
                   onChanged: _changed,

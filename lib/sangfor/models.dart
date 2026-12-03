@@ -50,10 +50,7 @@ class SangforAccount {
   }
 
   bool get canConnect =>
-      serverUri != null &&
-      username.trim().isNotEmpty &&
-      password.isNotEmpty &&
-      (type != SangforAccountType.atrust || loginDomain.trim().isNotEmpty);
+      serverUri != null && username.trim().isNotEmpty && password.isNotEmpty;
 
   SangforAccount copyWith({
     String? id,
